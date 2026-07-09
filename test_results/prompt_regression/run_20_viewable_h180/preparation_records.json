@@ -1,0 +1,122 @@
+[
+  {
+    "scene": "01_soft_ball_drop",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/01_soft_ball_drop.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/01_soft_ball_drop.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "02_tennis_ball_throw",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/02_tennis_ball_throw.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/02_tennis_ball_throw.json",
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "03_two_soft_balls_collide",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/03_two_soft_balls_collide.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/03_two_soft_balls_collide.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "04_water_pour_box",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/04_water_pour_box.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/04_water_pour_box.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "05_sand_pile",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/05_sand_pile.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/05_sand_pile.json",
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "06_snowball_fall",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/06_snowball_fall.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/06_snowball_fall.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "07_clay_cube_drop",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/07_clay_cube_drop.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/07_clay_cube_drop.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "08_jelly_cube_slide",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/08_jelly_cube_slide.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/08_jelly_cube_slide.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "09_liquid_splash_ball",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/09_liquid_splash_ball.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/09_liquid_splash_ball.json",
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "10_sand_on_soft_cube",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/10_sand_on_soft_cube.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/10_sand_on_soft_cube.json",
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "11_water_stream_plate",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/11_water_stream_plate.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/11_water_stream_plate.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "12_three_colored_balls",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/12_three_colored_balls.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/12_three_colored_balls.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "13_soft_cylinder_roll",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/13_soft_cylinder_roll.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/13_soft_cylinder_roll.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "14_liquid_into_bowl",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/14_liquid_into_bowl.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/14_liquid_into_bowl.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "15_snow_pile_obstacle",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/15_snow_pile_obstacle.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/15_snow_pile_obstacle.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "16_elastic_block_wall",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/16_elastic_block_wall.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/16_elastic_block_wall.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "17_viscous_drop",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/17_viscous_drop.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/17_viscous_drop.json",
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "18_sand_hourglass",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/18_sand_hourglass.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/18_sand_hourglass.json",
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "19_bouncy_pair",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/19_bouncy_pair.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/19_bouncy_pair.json",
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "20_mixed_material_demo",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/json/20_mixed_material_demo.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/json/20_mixed_material_demo.json",
+    "removed_render_actions": 0
+  }
+]

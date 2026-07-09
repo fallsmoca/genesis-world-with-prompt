@@ -1,0 +1,80 @@
+{
+  "objects": [
+    {
+      "id": "ground",
+      "type": "Plane",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "material": "Rigid"
+    },
+    {
+      "id": "ball",
+      "type": "Sphere",
+      "pos": [
+        -0.3,
+        0,
+        0.8
+      ],
+      "radius": 0.15,
+      "material": "MPM.Elastic",
+      "material_params": {
+        "E": 80000,
+        "nu": 0.3,
+        "rho": 600
+      }
+    },
+    {
+      "id": "table",
+      "type": "Box",
+      "pos": [
+        0,
+        0,
+        0.7
+      ],
+      "size": [
+        1.0,
+        0.7,
+        0.08
+      ],
+      "material": "Rigid",
+      "fixed": true
+    },
+    {
+      "id": "wall",
+      "type": "Box",
+      "pos": [
+        0.6,
+        0,
+        0.45
+      ],
+      "size": [
+        0.08,
+        0.9,
+        0.9
+      ],
+      "material": "Rigid",
+      "fixed": true
+    }
+  ],
+  "emitters": [],
+  "simulation": {
+    "dt": 0.005,
+    "gravity": [
+      0,
+      0,
+      -9.81
+    ]
+  },
+  "camera": {
+    "view": "corner"
+  },
+  "output": {
+    "filename": "34_a_moving_stick_sweeps_into_a_row_of_small_",
+    "duration": 0.3,
+    "render_every": 2,
+    "fps": 24
+  }
+}

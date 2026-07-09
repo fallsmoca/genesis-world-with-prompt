@@ -1,0 +1,202 @@
+[
+  {
+    "scene": "01_soft_ball_drop",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/01_soft_ball_drop.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/01_soft_ball_drop.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "02_tennis_ball_throw",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/02_tennis_ball_throw.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/02_tennis_ball_throw.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "03_two_soft_balls_collide",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/03_two_soft_balls_collide.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/03_two_soft_balls_collide.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "04_water_pour_box",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/04_water_pour_box.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/04_water_pour_box.json",
+    "horizon": 600,
+    "physical_seconds": 2.4,
+    "frames": 60,
+    "video_seconds": 5.0,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "05_sand_pile",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/05_sand_pile.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/05_sand_pile.json",
+    "horizon": 700,
+    "physical_seconds": 2.8000000000000003,
+    "frames": 70,
+    "video_seconds": 5.833333333333333,
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "06_snowball_fall",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/06_snowball_fall.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/06_snowball_fall.json",
+    "horizon": 400,
+    "physical_seconds": 1.6,
+    "frames": 40,
+    "video_seconds": 3.3333333333333335,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "07_clay_cube_drop",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/07_clay_cube_drop.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/07_clay_cube_drop.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "08_jelly_cube_slide",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/08_jelly_cube_slide.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/08_jelly_cube_slide.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "09_liquid_splash_ball",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/09_liquid_splash_ball.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/09_liquid_splash_ball.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "10_sand_on_soft_cube",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/10_sand_on_soft_cube.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/10_sand_on_soft_cube.json",
+    "horizon": 700,
+    "physical_seconds": 2.8000000000000003,
+    "frames": 70,
+    "video_seconds": 5.833333333333333,
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "11_water_stream_plate",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/11_water_stream_plate.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/11_water_stream_plate.json",
+    "horizon": 700,
+    "physical_seconds": 2.8000000000000003,
+    "frames": 70,
+    "video_seconds": 5.833333333333333,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "12_three_colored_balls",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/12_three_colored_balls.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/12_three_colored_balls.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "13_soft_cylinder_roll",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/13_soft_cylinder_roll.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/13_soft_cylinder_roll.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "14_liquid_into_bowl",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/14_liquid_into_bowl.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/14_liquid_into_bowl.json",
+    "horizon": 600,
+    "physical_seconds": 2.4,
+    "frames": 60,
+    "video_seconds": 5.0,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "15_snow_pile_obstacle",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/15_snow_pile_obstacle.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/15_snow_pile_obstacle.json",
+    "horizon": 600,
+    "physical_seconds": 2.4,
+    "frames": 60,
+    "video_seconds": 5.0,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "16_elastic_block_wall",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/16_elastic_block_wall.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/16_elastic_block_wall.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "17_viscous_drop",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/17_viscous_drop.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/17_viscous_drop.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  },
+  {
+    "scene": "18_sand_hourglass",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/18_sand_hourglass.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/18_sand_hourglass.json",
+    "horizon": 600,
+    "physical_seconds": 2.4,
+    "frames": 60,
+    "video_seconds": 5.0,
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "19_bouncy_pair",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/19_bouncy_pair.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/19_bouncy_pair.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 1
+  },
+  {
+    "scene": "20_mixed_material_demo",
+    "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_h5/raw_json/20_mixed_material_demo.json",
+    "run_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/json/20_mixed_material_demo.json",
+    "horizon": 500,
+    "physical_seconds": 2.0,
+    "frames": 50,
+    "video_seconds": 4.166666666666667,
+    "removed_render_actions": 0
+  }
+]

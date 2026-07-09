@@ -1,0 +1,820 @@
+{
+  "records": [
+    {
+      "id": "01",
+      "difficulty": "低",
+      "original_prompt": "A stone rolls down a hill.",
+      "source": "31",
+      "table": "1",
+      "slug": "01_a_soft_ball_rolls_down_a_fixed_sloped_ramp",
+      "normalized_prompt": "A soft ball rolls down a fixed sloped ramp and continues onto the ground.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/01_a_soft_ball_rolls_down_a_fixed_sloped_ramp.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/01_a_soft_ball_rolls_down_a_fixed_sloped_ramp.mp4",
+        "returncode": 0,
+        "duration_sec": 86.03,
+        "stdout_tail": ";159m[Genesis] [12:30:27] [INFO] Running at \u001b[38;5;121m5.77\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:28] [INFO] Running at \u001b[38;5;121m5.64\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:28] [INFO] Running at \u001b[38;5;121m5.71\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:28] [INFO] Running at \u001b[38;5;121m5.79\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:28] [INFO] Running at \u001b[38;5;121m5.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:28] [INFO] Running at \u001b[38;5;121m5.73\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:28] [INFO] Running at \u001b[38;5;121m5.81\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:29] [INFO] Running at \u001b[38;5;121m5.68\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:29] [INFO] Running at \u001b[38;5;121m5.74\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:29] [INFO] Running at \u001b[38;5;121m5.82\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:29] [INFO] Running at \u001b[38;5;121m5.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:29] [INFO] Running at \u001b[38;5;121m5.73\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:30] [INFO] Running at \u001b[38;5;121m5.81\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:30] [INFO] Running at \u001b[38;5;121m5.66\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:30] [INFO] Running at \u001b[38;5;121m5.72\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:30] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/01_a_soft_ball_rolls_down_a_fixed_sloped_ramp.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:30:31] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/01_a_soft_ball_rolls_down_a_fixed_sloped_ramp.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/01_a_soft_ball_rolls_down_a_fixed_sloped_ramp_final.png\n\u001b[38;5;159m[Genesis] [12:30:31] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/01_a_soft_ball_rolls_down_a_fixed_sloped_ramp.json"
+      }
+    },
+    {
+      "id": "02",
+      "difficulty": "低",
+      "original_prompt": "A rolling ball continues to travel in a straight line across a grassy field.",
+      "source": "32",
+      "table": "1",
+      "slug": "02_a_rolling_ball_travels_in_a_straight_line_",
+      "normalized_prompt": "A rolling ball travels in a straight line across a flat field.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/02_a_rolling_ball_travels_in_a_straight_line_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/02_a_rolling_ball_travels_in_a_straight_line_.mp4",
+        "returncode": 0,
+        "duration_sec": 95.73,
+        "stdout_tail": ";159m[Genesis] [13:48:54] [INFO] Running at \u001b[38;5;121m5.85\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:55] [INFO] Running at \u001b[38;5;121m5.69\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:55] [INFO] Running at \u001b[38;5;121m5.78\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:55] [INFO] Running at \u001b[38;5;121m5.89\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:55] [INFO] Running at \u001b[38;5;121m5.73\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:55] [INFO] Running at \u001b[38;5;121m5.79\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:56] [INFO] Running at \u001b[38;5;121m5.89\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:56] [INFO] Running at \u001b[38;5;121m5.73\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:56] [INFO] Running at \u001b[38;5;121m5.78\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:56] [INFO] Running at \u001b[38;5;121m5.88\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:57] [INFO] Running at \u001b[38;5;121m5.72\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:57] [INFO] Running at \u001b[38;5;121m5.78\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:57] [INFO] Running at \u001b[38;5;121m5.87\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:57] [INFO] Running at \u001b[38;5;121m5.72\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:57] [INFO] Running at \u001b[38;5;121m5.78\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:57] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/02_a_rolling_ball_travels_in_a_straight_line_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:48:58] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/02_a_rolling_ball_travels_in_a_straight_line_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/02_a_rolling_ball_travels_in_a_straight_line__final.png\n\u001b[38;5;159m[Genesis] [13:48:58] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/02_a_rolling_ball_travels_in_a_straight_line_.json"
+      }
+    },
+    {
+      "id": "03",
+      "difficulty": "低",
+      "original_prompt": "A book slides off the edge of the table and falls to the ground.",
+      "source": "31",
+      "table": "1",
+      "slug": "03_a_soft_rectangular_book_starts_near_the_ed",
+      "normalized_prompt": "A soft rectangular book starts near the edge of a fixed table, slides off, and falls to the ground.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/03_a_soft_rectangular_book_starts_near_the_ed.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/03_a_soft_rectangular_book_starts_near_the_ed.mp4",
+        "returncode": 0,
+        "duration_sec": 69.13,
+        "stdout_tail": ";159m[Genesis] [12:33:01] [INFO] Running at \u001b[38;5;121m6.63\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:02] [INFO] Running at \u001b[38;5;121m6.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:02] [INFO] Running at \u001b[38;5;121m6.56\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:02] [INFO] Running at \u001b[38;5;121m6.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:02] [INFO] Running at \u001b[38;5;121m6.50\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:02] [INFO] Running at \u001b[38;5;121m6.55\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:02] [INFO] Running at \u001b[38;5;121m6.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:03] [INFO] Running at \u001b[38;5;121m6.50\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:03] [INFO] Running at \u001b[38;5;121m6.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:03] [INFO] Running at \u001b[38;5;121m6.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:03] [INFO] Running at \u001b[38;5;121m6.49\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:03] [INFO] Running at \u001b[38;5;121m6.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:03] [INFO] Running at \u001b[38;5;121m6.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:04] [INFO] Running at \u001b[38;5;121m6.50\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:04] [INFO] Running at \u001b[38;5;121m6.56\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:04] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/03_a_soft_rectangular_book_starts_near_the_ed.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:33:05] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/03_a_soft_rectangular_book_starts_near_the_ed.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/03_a_soft_rectangular_book_starts_near_the_ed_final.png\n\u001b[38;5;159m[Genesis] [12:33:05] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1895,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/03_a_soft_rectangular_book_starts_near_the_ed.json"
+      }
+    },
+    {
+      "id": "04",
+      "difficulty": "中",
+      "original_prompt": "A toy car sits still on a smooth, wooden floor. A hand gently pushes it, and it rolls forward a short distance. The background is a brightly lit playroom.",
+      "source": "32",
+      "table": "1",
+      "slug": "04_a_small_soft_block_is_gently_pushed_and_sl",
+      "normalized_prompt": "A small soft block is gently pushed and slides forward across a smooth floor.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/04_a_small_soft_block_is_gently_pushed_and_sl.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/04_a_small_soft_block_is_gently_pushed_and_sl.mp4",
+        "returncode": 0,
+        "duration_sec": 83.38,
+        "stdout_tail": ";159m[Genesis] [12:34:24] [INFO] Running at \u001b[38;5;121m6.35\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:25] [INFO] Running at \u001b[38;5;121m6.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:25] [INFO] Running at \u001b[38;5;121m6.23\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:25] [INFO] Running at \u001b[38;5;121m6.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:25] [INFO] Running at \u001b[38;5;121m6.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:25] [INFO] Running at \u001b[38;5;121m6.20\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:26] [INFO] Running at \u001b[38;5;121m6.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:26] [INFO] Running at \u001b[38;5;121m6.14\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:26] [INFO] Running at \u001b[38;5;121m6.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:26] [INFO] Running at \u001b[38;5;121m6.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:26] [INFO] Running at \u001b[38;5;121m6.13\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:27] [INFO] Running at \u001b[38;5;121m6.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:27] [INFO] Running at \u001b[38;5;121m6.27\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:27] [INFO] Running at \u001b[38;5;121m6.11\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:27] [INFO] Running at \u001b[38;5;121m6.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:27] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/04_a_small_soft_block_is_gently_pushed_and_sl.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:34:28] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/04_a_small_soft_block_is_gently_pushed_and_sl.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/04_a_small_soft_block_is_gently_pushed_and_sl_final.png\n\u001b[38;5;159m[Genesis] [12:34:28] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/04_a_small_soft_block_is_gently_pushed_and_sl.json"
+      }
+    },
+    {
+      "id": "05",
+      "difficulty": "中",
+      "original_prompt": "A small wooden block slides down a smooth, steep metal slide.",
+      "source": "31",
+      "table": "1",
+      "slug": "05_a_small_soft_block_slides_down_a_smooth_fi",
+      "normalized_prompt": "A small soft block slides down a smooth fixed metal ramp.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/05_a_small_soft_block_slides_down_a_smooth_fi.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/05_a_small_soft_block_slides_down_a_smooth_fi.mp4",
+        "returncode": 0,
+        "duration_sec": 86.68,
+        "stdout_tail": ";159m[Genesis] [12:35:51] [INFO] Running at \u001b[38;5;121m5.72\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:51] [INFO] Running at \u001b[38;5;121m5.60\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:52] [INFO] Running at \u001b[38;5;121m5.65\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:52] [INFO] Running at \u001b[38;5;121m5.73\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:52] [INFO] Running at \u001b[38;5;121m5.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:52] [INFO] Running at \u001b[38;5;121m5.68\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:52] [INFO] Running at \u001b[38;5;121m5.75\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:53] [INFO] Running at \u001b[38;5;121m5.63\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:53] [INFO] Running at \u001b[38;5;121m5.69\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:53] [INFO] Running at \u001b[38;5;121m5.76\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:53] [INFO] Running at \u001b[38;5;121m5.65\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:53] [INFO] Running at \u001b[38;5;121m5.71\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:54] [INFO] Running at \u001b[38;5;121m5.76\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:54] [INFO] Running at \u001b[38;5;121m5.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:54] [INFO] Running at \u001b[38;5;121m5.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:54] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/05_a_small_soft_block_slides_down_a_smooth_fi.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:35:55] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/05_a_small_soft_block_slides_down_a_smooth_fi.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/05_a_small_soft_block_slides_down_a_smooth_fi_final.png\n\u001b[38;5;159m[Genesis] [12:35:55] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/05_a_small_soft_block_slides_down_a_smooth_fi.json"
+      }
+    },
+    {
+      "id": "06",
+      "difficulty": "中",
+      "original_prompt": "A skydiver steps out of an airplane, and falls downwards.",
+      "source": "33",
+      "table": "1",
+      "slug": "06_a_soft_ball_falls_from_a_high_position_tow",
+      "normalized_prompt": "A soft ball falls from a high position toward the ground.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/06_a_soft_ball_falls_from_a_high_position_tow.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/06_a_soft_ball_falls_from_a_high_position_tow.mp4",
+        "returncode": 0,
+        "duration_sec": 91.65,
+        "stdout_tail": ";159m[Genesis] [12:37:23] [INFO] Running at \u001b[38;5;121m5.63\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:23] [INFO] Running at \u001b[38;5;121m5.48\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:23] [INFO] Running at \u001b[38;5;121m5.55\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:23] [INFO] Running at \u001b[38;5;121m5.63\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:24] [INFO] Running at \u001b[38;5;121m5.48\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:24] [INFO] Running at \u001b[38;5;121m5.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:24] [INFO] Running at \u001b[38;5;121m5.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:24] [INFO] Running at \u001b[38;5;121m5.47\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:25] [INFO] Running at \u001b[38;5;121m5.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:25] [INFO] Running at \u001b[38;5;121m5.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:25] [INFO] Running at \u001b[38;5;121m5.47\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:25] [INFO] Running at \u001b[38;5;121m5.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:25] [INFO] Running at \u001b[38;5;121m5.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:26] [INFO] Running at \u001b[38;5;121m5.47\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:26] [INFO] Running at \u001b[38;5;121m5.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:26] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/06_a_soft_ball_falls_from_a_high_position_tow.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:37:27] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/06_a_soft_ball_falls_from_a_high_position_tow.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/06_a_soft_ball_falls_from_a_high_position_tow_final.png\n\u001b[38;5;159m[Genesis] [12:37:27] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/06_a_soft_ball_falls_from_a_high_position_tow.json"
+      }
+    },
+    {
+      "id": "07",
+      "difficulty": "高",
+      "original_prompt": "A child pours colorful beads from a plastic container into a glass jar until they overflow, scattering on the floor.",
+      "source": "25",
+      "table": "1",
+      "slug": "07_a_stream_of_colorful_sand_like_particles_p",
+      "normalized_prompt": "A stream of colorful sand-like particles pours from a box into a rigid container and overflows.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/07_a_stream_of_colorful_sand_like_particles_p.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/07_a_stream_of_colorful_sand_like_particles_p.mp4",
+        "returncode": 0,
+        "duration_sec": 76.69,
+        "stdout_tail": ";159m[Genesis] [12:38:40] [INFO] Running at \u001b[38;5;121m6.24\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:40] [INFO] Running at \u001b[38;5;121m6.07\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:41] [INFO] Running at \u001b[38;5;121m6.11\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:41] [INFO] Running at \u001b[38;5;121m6.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:41] [INFO] Running at \u001b[38;5;121m6.00\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:41] [INFO] Running at \u001b[38;5;121m6.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:41] [INFO] Running at \u001b[38;5;121m6.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:42] [INFO] Running at \u001b[38;5;121m6.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:42] [INFO] Running at \u001b[38;5;121m6.12\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:42] [INFO] Running at \u001b[38;5;121m6.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:42] [INFO] Running at \u001b[38;5;121m6.02\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:42] [INFO] Running at \u001b[38;5;121m6.06\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:42] [INFO] Running at \u001b[38;5;121m6.11\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:43] [INFO] Running at \u001b[38;5;121m5.95\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:43] [INFO] Running at \u001b[38;5;121m6.00\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:43] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/07_a_stream_of_colorful_sand_like_particles_p.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:38:44] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/07_a_stream_of_colorful_sand_like_particles_p.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/07_a_stream_of_colorful_sand_like_particles_p_final.png\n\u001b[38;5;159m[Genesis] [12:38:44] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1929,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/07_a_stream_of_colorful_sand_like_particles_p.json"
+      }
+    },
+    {
+      "id": "08",
+      "difficulty": "高",
+      "original_prompt": "A person pushes a shopping cart; the cart begins to move down a smooth aisle. The background shows a supermarket aisle.",
+      "source": "32",
+      "table": "1",
+      "slug": "08_a_rectangular_soft_cart_like_block_is_push",
+      "normalized_prompt": "A rectangular soft cart-like block is pushed along a smooth aisle.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/08_a_rectangular_soft_cart_like_block_is_push.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/08_a_rectangular_soft_cart_like_block_is_push.mp4",
+        "returncode": 0,
+        "duration_sec": 81.26,
+        "stdout_tail": ";159m[Genesis] [12:40:01] [INFO] Running at \u001b[38;5;121m6.42\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:01] [INFO] Running at \u001b[38;5;121m6.26\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:01] [INFO] Running at \u001b[38;5;121m6.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:01] [INFO] Running at \u001b[38;5;121m6.42\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:02] [INFO] Running at \u001b[38;5;121m6.27\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:02] [INFO] Running at \u001b[38;5;121m6.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:02] [INFO] Running at \u001b[38;5;121m6.43\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:02] [INFO] Running at \u001b[38;5;121m6.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:02] [INFO] Running at \u001b[38;5;121m6.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:03] [INFO] Running at \u001b[38;5;121m6.41\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:03] [INFO] Running at \u001b[38;5;121m6.26\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:03] [INFO] Running at \u001b[38;5;121m6.30\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:03] [INFO] Running at \u001b[38;5;121m6.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:03] [INFO] Running at \u001b[38;5;121m6.23\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:04] [INFO] Running at \u001b[38;5;121m6.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:04] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/08_a_rectangular_soft_cart_like_block_is_push.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:40:05] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/08_a_rectangular_soft_cart_like_block_is_push.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/08_a_rectangular_soft_cart_like_block_is_push_final.png\n\u001b[38;5;159m[Genesis] [12:40:05] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/08_a_rectangular_soft_cart_like_block_is_push.json"
+      }
+    },
+    {
+      "id": "09",
+      "difficulty": "低",
+      "original_prompt": "A child jumps on a trampoline, which depresses with each landing and returns to shape as the child jumps up.",
+      "source": "31",
+      "table": "2",
+      "slug": "09_a_soft_ball_repeatedly_impacts_an_elastic_",
+      "normalized_prompt": "A soft ball repeatedly impacts an elastic pad and rebounds.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/09_a_soft_ball_repeatedly_impacts_an_elastic_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/09_a_soft_ball_repeatedly_impacts_an_elastic_.mp4",
+        "returncode": 0,
+        "duration_sec": 150.42,
+        "stdout_tail": ";159m[Genesis] [12:42:30] [INFO] Running at \u001b[38;5;121m4.12\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:30] [INFO] Running at \u001b[38;5;121m3.98\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:31] [INFO] Running at \u001b[38;5;121m4.09\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:31] [INFO] Running at \u001b[38;5;121m4.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:31] [INFO] Running at \u001b[38;5;121m4.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:32] [INFO] Running at \u001b[38;5;121m4.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:32] [INFO] Running at \u001b[38;5;121m4.25\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:32] [INFO] Running at \u001b[38;5;121m4.11\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:33] [INFO] Running at \u001b[38;5;121m4.21\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:33] [INFO] Running at \u001b[38;5;121m4.30\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:34] [INFO] Running at \u001b[38;5;121m4.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:34] [INFO] Running at \u001b[38;5;121m4.25\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:34] [INFO] Running at \u001b[38;5;121m4.34\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:35] [INFO] Running at \u001b[38;5;121m4.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:35] [INFO] Running at \u001b[38;5;121m4.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:35] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/09_a_soft_ball_repeatedly_impacts_an_elastic_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:42:36] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/09_a_soft_ball_repeatedly_impacts_an_elastic_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/09_a_soft_ball_repeatedly_impacts_an_elastic__final.png\n\u001b[38;5;159m[Genesis] [12:42:36] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/09_a_soft_ball_repeatedly_impacts_an_elastic_.json"
+      }
+    },
+    {
+      "id": "10",
+      "difficulty": "低",
+      "original_prompt": "A vibrant, elastic tennis ball is thrown forcefully towards the ground, capturing its dynamic interaction with the surface upon impact.",
+      "source": "34",
+      "table": "2",
+      "slug": "10_a_vibrant_elastic_tennis_ball_is_thrown_fo",
+      "normalized_prompt": "A vibrant elastic tennis ball is thrown forcefully toward the ground and bounces.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/10_a_vibrant_elastic_tennis_ball_is_thrown_fo.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/10_a_vibrant_elastic_tennis_ball_is_thrown_fo.mp4",
+        "returncode": 0,
+        "duration_sec": 98.51,
+        "stdout_tail": ";159m[Genesis] [12:44:09] [INFO] Running at \u001b[38;5;121m5.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:10] [INFO] Running at \u001b[38;5;121m5.34\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:10] [INFO] Running at \u001b[38;5;121m5.42\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:10] [INFO] Running at \u001b[38;5;121m5.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:11] [INFO] Running at \u001b[38;5;121m5.36\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:11] [INFO] Running at \u001b[38;5;121m5.45\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:11] [INFO] Running at \u001b[38;5;121m5.53\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:11] [INFO] Running at \u001b[38;5;121m5.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:11] [INFO] Running at \u001b[38;5;121m5.45\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:11] [INFO] Running at \u001b[38;5;121m5.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:12] [INFO] Running at \u001b[38;5;121m5.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:12] [INFO] Running at \u001b[38;5;121m5.46\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:12] [INFO] Running at \u001b[38;5;121m5.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:13] [INFO] Running at \u001b[38;5;121m5.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:13] [INFO] Running at \u001b[38;5;121m5.45\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:13] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/10_a_vibrant_elastic_tennis_ball_is_thrown_fo.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:44:14] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/10_a_vibrant_elastic_tennis_ball_is_thrown_fo.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/10_a_vibrant_elastic_tennis_ball_is_thrown_fo_final.png\n\u001b[38;5;159m[Genesis] [12:44:14] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/10_a_vibrant_elastic_tennis_ball_is_thrown_fo.json"
+      }
+    },
+    {
+      "id": "11",
+      "difficulty": "中",
+      "original_prompt": "A timelapse of a water-filled sponge being forcefully squeezed by hand, with the pressure intensifying rapidly over time.",
+      "source": "34",
+      "table": "2",
+      "slug": "11_a_water_filled_soft_cube_is_squeezed_by_a_",
+      "normalized_prompt": "A water-filled soft cube is squeezed by a descending rigid plate.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/11_a_water_filled_soft_cube_is_squeezed_by_a_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/11_a_water_filled_soft_cube_is_squeezed_by_a_.mp4",
+        "returncode": 0,
+        "duration_sec": 150.34,
+        "stdout_tail": ";159m[Genesis] [12:46:36] [INFO] Running at \u001b[38;5;121m3.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:37] [INFO] Running at \u001b[38;5;121m3.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:37] [INFO] Running at \u001b[38;5;121m3.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:38] [INFO] Running at \u001b[38;5;121m3.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:39] [INFO] Running at \u001b[38;5;121m3.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:39] [INFO] Running at \u001b[38;5;121m3.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:39] [INFO] Running at \u001b[38;5;121m3.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:40] [INFO] Running at \u001b[38;5;121m3.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:40] [INFO] Running at \u001b[38;5;121m3.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:40] [INFO] Running at \u001b[38;5;121m3.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:41] [INFO] Running at \u001b[38;5;121m3.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:41] [INFO] Running at \u001b[38;5;121m3.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:42] [INFO] Running at \u001b[38;5;121m3.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:42] [INFO] Running at \u001b[38;5;121m3.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:43] [INFO] Running at \u001b[38;5;121m3.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:43] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/11_a_water_filled_soft_cube_is_squeezed_by_a_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:46:44] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/11_a_water_filled_soft_cube_is_squeezed_by_a_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/11_a_water_filled_soft_cube_is_squeezed_by_a__final.png\n\u001b[38;5;159m[Genesis] [12:46:44] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/11_a_water_filled_soft_cube_is_squeezed_by_a_.json"
+      }
+    },
+    {
+      "id": "12",
+      "difficulty": "中",
+      "original_prompt": "A timelapse of a water-filled soft towel being forcefully squeezed by hand, with the pressure intensifying rapidly over time.",
+      "source": "34",
+      "table": "2",
+      "slug": "12_a_water_filled_soft_towel_like_slab_is_squ",
+      "normalized_prompt": "A water-filled soft towel-like slab is squeezed by a descending rigid plate.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/12_a_water_filled_soft_towel_like_slab_is_squ.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/12_a_water_filled_soft_towel_like_slab_is_squ.mp4",
+        "returncode": 0,
+        "duration_sec": 144.48,
+        "stdout_tail": ";159m[Genesis] [12:49:01] [INFO] Running at \u001b[38;5;121m3.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:02] [INFO] Running at \u001b[38;5;121m3.09\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:02] [INFO] Running at \u001b[38;5;121m3.14\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:02] [INFO] Running at \u001b[38;5;121m3.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:03] [INFO] Running at \u001b[38;5;121m3.08\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:03] [INFO] Running at \u001b[38;5;121m3.13\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:04] [INFO] Running at \u001b[38;5;121m3.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:04] [INFO] Running at \u001b[38;5;121m3.08\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:05] [INFO] Running at \u001b[38;5;121m3.13\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:05] [INFO] Running at \u001b[38;5;121m3.17\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:06] [INFO] Running at \u001b[38;5;121m3.08\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:06] [INFO] Running at \u001b[38;5;121m3.13\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:06] [INFO] Running at \u001b[38;5;121m3.17\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:07] [INFO] Running at \u001b[38;5;121m3.08\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:07] [INFO] Running at \u001b[38;5;121m3.13\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:07] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/12_a_water_filled_soft_towel_like_slab_is_squ.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:49:08] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/12_a_water_filled_soft_towel_like_slab_is_squ.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/12_a_water_filled_soft_towel_like_slab_is_squ_final.png\n\u001b[38;5;159m[Genesis] [12:49:09] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/12_a_water_filled_soft_towel_like_slab_is_squ.json"
+      }
+    },
+    {
+      "id": "13",
+      "difficulty": "中",
+      "original_prompt": "A timelapse of a balloon filled with air being pressed down by hand, with the pressure intensifying rapidly over time.",
+      "source": "34",
+      "table": "2",
+      "slug": "13_an_elastic_balloon_like_soft_ball_is_press",
+      "normalized_prompt": "An elastic balloon-like soft ball is pressed down by a descending rigid plate.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/13_an_elastic_balloon_like_soft_ball_is_press.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/13_an_elastic_balloon_like_soft_ball_is_press.mp4",
+        "returncode": 0,
+        "duration_sec": 138.39,
+        "stdout_tail": ";159m[Genesis] [12:51:20] [INFO] Running at \u001b[38;5;121m3.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:21] [INFO] Running at \u001b[38;5;121m3.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:21] [INFO] Running at \u001b[38;5;121m3.33\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:21] [INFO] Running at \u001b[38;5;121m3.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:22] [INFO] Running at \u001b[38;5;121m3.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:22] [INFO] Running at \u001b[38;5;121m3.33\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:22] [INFO] Running at \u001b[38;5;121m3.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:23] [INFO] Running at \u001b[38;5;121m3.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:23] [INFO] Running at \u001b[38;5;121m3.34\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:24] [INFO] Running at \u001b[38;5;121m3.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:24] [INFO] Running at \u001b[38;5;121m3.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:25] [INFO] Running at \u001b[38;5;121m3.34\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:25] [INFO] Running at \u001b[38;5;121m3.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:25] [INFO] Running at \u001b[38;5;121m3.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:26] [INFO] Running at \u001b[38;5;121m3.34\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:26] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/13_an_elastic_balloon_like_soft_ball_is_press.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:51:27] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/13_an_elastic_balloon_like_soft_ball_is_press.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/13_an_elastic_balloon_like_soft_ball_is_press_final.png\n\u001b[38;5;159m[Genesis] [12:51:27] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/13_an_elastic_balloon_like_soft_ball_is_press.json"
+      }
+    },
+    {
+      "id": "14",
+      "difficulty": "高",
+      "original_prompt": "A hand slowly presses a needle into the surface of a fully inflated balloon, with the tip gradually penetrating the outer layer.",
+      "source": "34",
+      "table": "2",
+      "slug": "14_a_thin_fixed_needle_presses_into_an_inflat",
+      "normalized_prompt": "A thin fixed needle presses into an inflated soft ball.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/14_a_thin_fixed_needle_presses_into_an_inflat.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/14_a_thin_fixed_needle_presses_into_an_inflat.mp4",
+        "returncode": 0,
+        "duration_sec": 108.2,
+        "stdout_tail": ";159m[Genesis] [12:53:10] [INFO] Running at \u001b[38;5;121m4.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:10] [INFO] Running at \u001b[38;5;121m4.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:11] [INFO] Running at \u001b[38;5;121m4.45\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:11] [INFO] Running at \u001b[38;5;121m4.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:11] [INFO] Running at \u001b[38;5;121m4.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:11] [INFO] Running at \u001b[38;5;121m4.45\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:12] [INFO] Running at \u001b[38;5;121m4.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:12] [INFO] Running at \u001b[38;5;121m4.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:12] [INFO] Running at \u001b[38;5;121m4.45\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:12] [INFO] Running at \u001b[38;5;121m4.52\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:13] [INFO] Running at \u001b[38;5;121m4.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:13] [INFO] Running at \u001b[38;5;121m4.45\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:13] [INFO] Running at \u001b[38;5;121m4.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:14] [INFO] Running at \u001b[38;5;121m4.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:14] [INFO] Running at \u001b[38;5;121m4.45\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:14] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/14_a_thin_fixed_needle_presses_into_an_inflat.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:53:15] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/14_a_thin_fixed_needle_presses_into_an_inflat.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/14_a_thin_fixed_needle_presses_into_an_inflat_final.png\n\u001b[38;5;159m[Genesis] [12:53:15] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/14_a_thin_fixed_needle_presses_into_an_inflat.json"
+      }
+    },
+    {
+      "id": "15",
+      "difficulty": "高",
+      "original_prompt": "A pin slowly presses into the surface of a water-filled balloon, with the tip gradually penetrating the outer layer.",
+      "source": "34",
+      "table": "2",
+      "slug": "15_a_thin_fixed_pin_presses_into_a_liquid_fil",
+      "normalized_prompt": "A thin fixed pin presses into a liquid-filled soft ball.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/15_a_thin_fixed_pin_presses_into_a_liquid_fil.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/15_a_thin_fixed_pin_presses_into_a_liquid_fil.mp4",
+        "returncode": 0,
+        "duration_sec": 113.21,
+        "stdout_tail": ";159m[Genesis] [12:55:03] [INFO] Running at \u001b[38;5;121m3.43\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:03] [INFO] Running at \u001b[38;5;121m3.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:03] [INFO] Running at \u001b[38;5;121m3.41\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:04] [INFO] Running at \u001b[38;5;121m3.43\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:04] [INFO] Running at \u001b[38;5;121m3.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:04] [INFO] Running at \u001b[38;5;121m3.40\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:04] [INFO] Running at \u001b[38;5;121m3.43\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:05] [INFO] Running at \u001b[38;5;121m3.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:05] [INFO] Running at \u001b[38;5;121m3.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:05] [INFO] Running at \u001b[38;5;121m3.40\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:06] [INFO] Running at \u001b[38;5;121m3.36\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:06] [INFO] Running at \u001b[38;5;121m3.38\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:06] [INFO] Running at \u001b[38;5;121m3.40\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:07] [INFO] Running at \u001b[38;5;121m3.35\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:07] [INFO] Running at \u001b[38;5;121m3.37\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:07] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/15_a_thin_fixed_pin_presses_into_a_liquid_fil.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:55:08] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/15_a_thin_fixed_pin_presses_into_a_liquid_fil.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/15_a_thin_fixed_pin_presses_into_a_liquid_fil_final.png\n\u001b[38;5;159m[Genesis] [12:55:08] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/15_a_thin_fixed_pin_presses_into_a_liquid_fil.json"
+      }
+    },
+    {
+      "id": "16",
+      "difficulty": "高",
+      "original_prompt": "A hand stretches a coiled spring attached to a wall. Once released, the spring snaps back to its original shape. Arrows illustrate the tension and restoring force.",
+      "source": "32",
+      "table": "2",
+      "slug": "16_a_soft_elastic_cylinder_attached_near_a_wa",
+      "normalized_prompt": "A soft elastic cylinder attached near a wall is stretched and released.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/16_a_soft_elastic_cylinder_attached_near_a_wa.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/16_a_soft_elastic_cylinder_attached_near_a_wa.mp4",
+        "returncode": 0,
+        "duration_sec": 73.03,
+        "stdout_tail": ";159m[Genesis] [12:56:18] [INFO] Running at \u001b[38;5;121m6.49\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:18] [INFO] Running at \u001b[38;5;121m6.41\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:18] [INFO] Running at \u001b[38;5;121m6.46\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:18] [INFO] Running at \u001b[38;5;121m6.52\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:19] [INFO] Running at \u001b[38;5;121m6.42\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:19] [INFO] Running at \u001b[38;5;121m6.47\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:19] [INFO] Running at \u001b[38;5;121m6.53\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:19] [INFO] Running at \u001b[38;5;121m6.43\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:19] [INFO] Running at \u001b[38;5;121m6.47\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:19] [INFO] Running at \u001b[38;5;121m6.53\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:20] [INFO] Running at \u001b[38;5;121m6.43\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:20] [INFO] Running at \u001b[38;5;121m6.48\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:20] [INFO] Running at \u001b[38;5;121m6.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:20] [INFO] Running at \u001b[38;5;121m6.43\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:20] [INFO] Running at \u001b[38;5;121m6.48\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:20] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/16_a_soft_elastic_cylinder_attached_near_a_wa.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:56:21] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/16_a_soft_elastic_cylinder_attached_near_a_wa.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/16_a_soft_elastic_cylinder_attached_near_a_wa_final.png\n\u001b[38;5;159m[Genesis] [12:56:21] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/16_a_soft_elastic_cylinder_attached_near_a_wa.json"
+      }
+    },
+    {
+      "id": "17",
+      "difficulty": "低",
+      "original_prompt": "A teapot pours hot tea into a cup.",
+      "source": "31",
+      "table": "3",
+      "slug": "17_a_liquid_stream_pours_from_above_into_a_ri",
+      "normalized_prompt": "A liquid stream pours from above into a rigid cup-shaped box.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/17_a_liquid_stream_pours_from_above_into_a_ri.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/17_a_liquid_stream_pours_from_above_into_a_ri.mp4",
+        "returncode": 0,
+        "duration_sec": 83.01,
+        "stdout_tail": ";159m[Genesis] [12:57:41] [INFO] Running at \u001b[38;5;121m9.00\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:41] [INFO] Running at \u001b[38;5;121m8.76\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:41] [INFO] Running at \u001b[38;5;121m8.89\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:42] [INFO] Running at \u001b[38;5;121m9.01\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:42] [INFO] Running at \u001b[38;5;121m8.78\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:42] [INFO] Running at \u001b[38;5;121m8.91\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:42] [INFO] Running at \u001b[38;5;121m9.05\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:42] [INFO] Running at \u001b[38;5;121m8.81\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:42] [INFO] Running at \u001b[38;5;121m8.94\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:42] [INFO] Running at \u001b[38;5;121m9.04\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:43] [INFO] Running at \u001b[38;5;121m8.81\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:43] [INFO] Running at \u001b[38;5;121m8.92\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:43] [INFO] Running at \u001b[38;5;121m9.04\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:43] [INFO] Running at \u001b[38;5;121m8.80\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:43] [INFO] Running at \u001b[38;5;121m8.94\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:43] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/17_a_liquid_stream_pours_from_above_into_a_ri.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:57:44] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/17_a_liquid_stream_pours_from_above_into_a_ri.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/17_a_liquid_stream_pours_from_above_into_a_ri_final.png\n\u001b[38;5;159m[Genesis] [12:57:44] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1929,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/17_a_liquid_stream_pours_from_above_into_a_ri.json"
+      }
+    },
+    {
+      "id": "18",
+      "difficulty": "低",
+      "original_prompt": "Milk is poured into coffee.",
+      "source": "31",
+      "table": "3",
+      "slug": "18_a_white_liquid_stream_pours_into_a_darker_",
+      "normalized_prompt": "A white liquid stream pours into a darker liquid pool.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/18_a_white_liquid_stream_pours_into_a_darker_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/18_a_white_liquid_stream_pours_into_a_darker_.mp4",
+        "returncode": 0,
+        "duration_sec": 110.17,
+        "stdout_tail": ";159m[Genesis] [12:59:29] [INFO] Running at \u001b[38;5;121m4.27\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:30] [INFO] Running at \u001b[38;5;121m4.17\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:30] [INFO] Running at \u001b[38;5;121m4.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:30] [INFO] Running at \u001b[38;5;121m4.27\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:31] [INFO] Running at \u001b[38;5;121m4.17\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:31] [INFO] Running at \u001b[38;5;121m4.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:31] [INFO] Running at \u001b[38;5;121m4.27\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:32] [INFO] Running at \u001b[38;5;121m4.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:32] [INFO] Running at \u001b[38;5;121m4.21\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:32] [INFO] Running at \u001b[38;5;121m4.26\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:32] [INFO] Running at \u001b[38;5;121m4.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:33] [INFO] Running at \u001b[38;5;121m4.21\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:33] [INFO] Running at \u001b[38;5;121m4.26\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:33] [INFO] Running at \u001b[38;5;121m4.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:33] [INFO] Running at \u001b[38;5;121m4.21\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:33] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/18_a_white_liquid_stream_pours_into_a_darker_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [12:59:35] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/18_a_white_liquid_stream_pours_into_a_darker_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/18_a_white_liquid_stream_pours_into_a_darker__final.png\n\u001b[38;5;159m[Genesis] [12:59:35] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1929,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/18_a_white_liquid_stream_pours_into_a_darker_.json"
+      }
+    },
+    {
+      "id": "19",
+      "difficulty": "低",
+      "original_prompt": "Raindrops fall into a pond.",
+      "source": "31",
+      "table": "3",
+      "slug": "19_raindrop_like_liquid_particles_fall_into_a",
+      "normalized_prompt": "Raindrop-like liquid particles fall into a shallow liquid pool.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/19_raindrop_like_liquid_particles_fall_into_a.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/19_raindrop_like_liquid_particles_fall_into_a.mp4",
+        "returncode": 0,
+        "duration_sec": 107.03,
+        "stdout_tail": ";159m[Genesis] [13:01:17] [INFO] Running at \u001b[38;5;121m4.30\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:17] [INFO] Running at \u001b[38;5;121m4.20\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:17] [INFO] Running at \u001b[38;5;121m4.25\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:17] [INFO] Running at \u001b[38;5;121m4.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:18] [INFO] Running at \u001b[38;5;121m4.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:18] [INFO] Running at \u001b[38;5;121m4.24\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:18] [INFO] Running at \u001b[38;5;121m4.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:19] [INFO] Running at \u001b[38;5;121m4.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:19] [INFO] Running at \u001b[38;5;121m4.24\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:19] [INFO] Running at \u001b[38;5;121m4.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:20] [INFO] Running at \u001b[38;5;121m4.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:20] [INFO] Running at \u001b[38;5;121m4.24\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:20] [INFO] Running at \u001b[38;5;121m4.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:20] [INFO] Running at \u001b[38;5;121m4.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:21] [INFO] Running at \u001b[38;5;121m4.23\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:21] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/19_raindrop_like_liquid_particles_fall_into_a.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:01:22] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/19_raindrop_like_liquid_particles_fall_into_a.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/19_raindrop_like_liquid_particles_fall_into_a_final.png\n\u001b[38;5;159m[Genesis] [13:01:22] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1929,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/19_raindrop_like_liquid_particles_fall_into_a.json"
+      }
+    },
+    {
+      "id": "20",
+      "difficulty": "中",
+      "original_prompt": "A black balloon is attached to a fixed electric air pump hose on a table with a plain wall in the background. Air is being pumped in the balloon.",
+      "source": "35",
+      "table": "3",
+      "slug": "20_a_soft_balloon_like_ball_expands_near_a_fi",
+      "normalized_prompt": "A soft balloon-like ball expands near a fixed hose represented by a cylinder.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/20_a_soft_balloon_like_ball_expands_near_a_fi.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/20_a_soft_balloon_like_ball_expands_near_a_fi.mp4",
+        "returncode": 0,
+        "duration_sec": 99.53,
+        "stdout_tail": ";159m[Genesis] [13:02:57] [INFO] Running at \u001b[38;5;121m4.63\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:57] [INFO] Running at \u001b[38;5;121m4.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:57] [INFO] Running at \u001b[38;5;121m4.58\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:58] [INFO] Running at \u001b[38;5;121m4.64\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:58] [INFO] Running at \u001b[38;5;121m4.52\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:58] [INFO] Running at \u001b[38;5;121m4.59\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:58] [INFO] Running at \u001b[38;5;121m4.65\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:59] [INFO] Running at \u001b[38;5;121m4.53\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:59] [INFO] Running at \u001b[38;5;121m4.59\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:02:59] [INFO] Running at \u001b[38;5;121m4.66\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:03:00] [INFO] Running at \u001b[38;5;121m4.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:03:00] [INFO] Running at \u001b[38;5;121m4.60\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:03:00] [INFO] Running at \u001b[38;5;121m4.66\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:03:00] [INFO] Running at \u001b[38;5;121m4.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:03:01] [INFO] Running at \u001b[38;5;121m4.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:03:01] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/20_a_soft_balloon_like_ball_expands_near_a_fi.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:03:01] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/20_a_soft_balloon_like_ball_expands_near_a_fi.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/20_a_soft_balloon_like_ball_expands_near_a_fi_final.png\n\u001b[38;5;159m[Genesis] [13:03:02] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/20_a_soft_balloon_like_ball_expands_near_a_fi.json"
+      }
+    },
+    {
+      "id": "21",
+      "difficulty": "中",
+      "original_prompt": "A clear glass of vinegar is gently poured into a glass of water.",
+      "source": "36",
+      "table": "3",
+      "slug": "21_a_clear_liquid_stream_pours_into_another_l",
+      "normalized_prompt": "A clear liquid stream pours into another liquid pool.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/21_a_clear_liquid_stream_pours_into_another_l.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/21_a_clear_liquid_stream_pours_into_another_l.mp4",
+        "returncode": 0,
+        "duration_sec": 107.72,
+        "stdout_tail": ";159m[Genesis] [13:04:44] [INFO] Running at \u001b[38;5;121m4.30\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:44] [INFO] Running at \u001b[38;5;121m4.20\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:45] [INFO] Running at \u001b[38;5;121m4.25\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:45] [INFO] Running at \u001b[38;5;121m4.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:45] [INFO] Running at \u001b[38;5;121m4.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:45] [INFO] Running at \u001b[38;5;121m4.24\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:46] [INFO] Running at \u001b[38;5;121m4.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:46] [INFO] Running at \u001b[38;5;121m4.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:46] [INFO] Running at \u001b[38;5;121m4.24\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:46] [INFO] Running at \u001b[38;5;121m4.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:47] [INFO] Running at \u001b[38;5;121m4.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:47] [INFO] Running at \u001b[38;5;121m4.23\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:47] [INFO] Running at \u001b[38;5;121m4.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:48] [INFO] Running at \u001b[38;5;121m4.17\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:48] [INFO] Running at \u001b[38;5;121m4.23\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:48] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/21_a_clear_liquid_stream_pours_into_another_l.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:04:49] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/21_a_clear_liquid_stream_pours_into_another_l.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/21_a_clear_liquid_stream_pours_into_another_l_final.png\n\u001b[38;5;159m[Genesis] [13:04:49] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1929,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/21_a_clear_liquid_stream_pours_into_another_l.json"
+      }
+    },
+    {
+      "id": "22",
+      "difficulty": "中",
+      "original_prompt": "A clear glass of juice is gently poured into a glass of water.",
+      "source": "36",
+      "table": "3",
+      "slug": "22_an_orange_liquid_stream_pours_into_a_blue_",
+      "normalized_prompt": "An orange liquid stream pours into a blue liquid pool.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/22_an_orange_liquid_stream_pours_into_a_blue_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/22_an_orange_liquid_stream_pours_into_a_blue_.mp4",
+        "returncode": 0,
+        "duration_sec": 106.65,
+        "stdout_tail": ";159m[Genesis] [13:06:30] [INFO] Running at \u001b[38;5;121m4.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:30] [INFO] Running at \u001b[38;5;121m4.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:31] [INFO] Running at \u001b[38;5;121m4.27\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:31] [INFO] Running at \u001b[38;5;121m4.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:31] [INFO] Running at \u001b[38;5;121m4.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:31] [INFO] Running at \u001b[38;5;121m4.26\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:32] [INFO] Running at \u001b[38;5;121m4.31\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:32] [INFO] Running at \u001b[38;5;121m4.21\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:32] [INFO] Running at \u001b[38;5;121m4.27\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:32] [INFO] Running at \u001b[38;5;121m4.33\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:33] [INFO] Running at \u001b[38;5;121m4.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:33] [INFO] Running at \u001b[38;5;121m4.27\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:33] [INFO] Running at \u001b[38;5;121m4.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:34] [INFO] Running at \u001b[38;5;121m4.21\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:34] [INFO] Running at \u001b[38;5;121m4.26\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:34] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/22_an_orange_liquid_stream_pours_into_a_blue_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:06:35] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/22_an_orange_liquid_stream_pours_into_a_blue_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/22_an_orange_liquid_stream_pours_into_a_blue__final.png\n\u001b[38;5;159m[Genesis] [13:06:35] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1929,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/22_an_orange_liquid_stream_pours_into_a_blue_.json"
+      }
+    },
+    {
+      "id": "23",
+      "difficulty": "高",
+      "original_prompt": "A cup of water is slowly poured out in the space station, releasing the liquid into the surrounding area.",
+      "source": "34",
+      "table": "3",
+      "slug": "23_a_liquid_blob_moves_in_zero_gravity_inside",
+      "normalized_prompt": "A liquid blob moves in zero gravity inside the MPM domain.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/23_a_liquid_blob_moves_in_zero_gravity_inside.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/23_a_liquid_blob_moves_in_zero_gravity_inside.mp4",
+        "returncode": 0,
+        "duration_sec": 130.1,
+        "stdout_tail": ";159m[Genesis] [13:08:39] [INFO] Running at \u001b[38;5;121m4.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:40] [INFO] Running at \u001b[38;5;121m4.44\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:40] [INFO] Running at \u001b[38;5;121m4.52\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:40] [INFO] Running at \u001b[38;5;121m4.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:41] [INFO] Running at \u001b[38;5;121m4.44\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:41] [INFO] Running at \u001b[38;5;121m4.52\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:41] [INFO] Running at \u001b[38;5;121m4.60\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:42] [INFO] Running at \u001b[38;5;121m4.44\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:42] [INFO] Running at \u001b[38;5;121m4.52\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:42] [INFO] Running at \u001b[38;5;121m4.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:43] [INFO] Running at \u001b[38;5;121m4.44\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:43] [INFO] Running at \u001b[38;5;121m4.53\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:43] [INFO] Running at \u001b[38;5;121m4.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:44] [INFO] Running at \u001b[38;5;121m4.44\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:44] [INFO] Running at \u001b[38;5;121m4.52\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:44] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/23_a_liquid_blob_moves_in_zero_gravity_inside.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:08:46] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/23_a_liquid_blob_moves_in_zero_gravity_inside.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/23_a_liquid_blob_moves_in_zero_gravity_inside_final.png\n\u001b[38;5;159m[Genesis] [13:08:46] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/23_a_liquid_blob_moves_in_zero_gravity_inside.json"
+      }
+    },
+    {
+      "id": "24",
+      "difficulty": "高",
+      "original_prompt": "A person vigorously twists a wet towel, water spraying outwards in a visible arc.",
+      "source": "25",
+      "table": "3",
+      "slug": "24_a_wet_soft_bar_emits_liquid_sideways_in_an",
+      "normalized_prompt": "A wet soft bar emits liquid sideways in an arc.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/24_a_wet_soft_bar_emits_liquid_sideways_in_an.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/24_a_wet_soft_bar_emits_liquid_sideways_in_an.mp4",
+        "returncode": 0,
+        "duration_sec": 102.28,
+        "stdout_tail": ";159m[Genesis] [13:10:24] [INFO] Running at \u001b[38;5;121m5.49\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:24] [INFO] Running at \u001b[38;5;121m5.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:24] [INFO] Running at \u001b[38;5;121m5.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:24] [INFO] Running at \u001b[38;5;121m5.49\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:25] [INFO] Running at \u001b[38;5;121m5.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:25] [INFO] Running at \u001b[38;5;121m5.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:25] [INFO] Running at \u001b[38;5;121m5.50\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:26] [INFO] Running at \u001b[38;5;121m5.33\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:26] [INFO] Running at \u001b[38;5;121m5.40\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:26] [INFO] Running at \u001b[38;5;121m5.50\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:26] [INFO] Running at \u001b[38;5;121m5.34\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:27] [INFO] Running at \u001b[38;5;121m5.41\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:27] [INFO] Running at \u001b[38;5;121m5.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:27] [INFO] Running at \u001b[38;5;121m5.34\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:27] [INFO] Running at \u001b[38;5;121m5.42\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:27] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/24_a_wet_soft_bar_emits_liquid_sideways_in_an.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:10:28] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/24_a_wet_soft_bar_emits_liquid_sideways_in_an.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/24_a_wet_soft_bar_emits_liquid_sideways_in_an_final.png\n\u001b[38;5;159m[Genesis] [13:10:28] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1929,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/24_a_wet_soft_bar_emits_liquid_sideways_in_an.json"
+      }
+    },
+    {
+      "id": "25",
+      "difficulty": "高",
+      "original_prompt": "A leaf blower is pointed at a patch of leaves on a lawn; the leaves are forcefully displaced in a specific direction.",
+      "source": "25",
+      "table": "3",
+      "slug": "25_many_small_leaf_like_soft_particles_are_pu",
+      "normalized_prompt": "Many small leaf-like soft particles are pushed in one direction by an invisible wind.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/25_many_small_leaf_like_soft_particles_are_pu.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/25_many_small_leaf_like_soft_particles_are_pu.mp4",
+        "returncode": 0,
+        "duration_sec": 68.55,
+        "stdout_tail": ";159m[Genesis] [13:11:34] [INFO] Running at \u001b[38;5;121m7.64\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:34] [INFO] Running at \u001b[38;5;121m7.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:34] [INFO] Running at \u001b[38;5;121m7.59\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:34] [INFO] Running at \u001b[38;5;121m7.66\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:34] [INFO] Running at \u001b[38;5;121m7.57\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:34] [INFO] Running at \u001b[38;5;121m7.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:34] [INFO] Running at \u001b[38;5;121m7.66\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Running at \u001b[38;5;121m7.55\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Running at \u001b[38;5;121m7.56\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Running at \u001b[38;5;121m7.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Running at \u001b[38;5;121m7.51\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Running at \u001b[38;5;121m7.54\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Running at \u001b[38;5;121m7.60\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Running at \u001b[38;5;121m7.57\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Running at \u001b[38;5;121m7.65\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:35] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/25_many_small_leaf_like_soft_particles_are_pu.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:11:37] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/25_many_small_leaf_like_soft_particles_are_pu.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/25_many_small_leaf_like_soft_particles_are_pu_final.png\n\u001b[38;5;159m[Genesis] [13:11:37] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/25_many_small_leaf_like_soft_particles_are_pu.json"
+      }
+    },
+    {
+      "id": "26",
+      "difficulty": "低",
+      "original_prompt": "A tennis ball hits the ground and bounces back up.",
+      "source": "31",
+      "table": "4",
+      "slug": "26_a_tennis_ball_hits_the_ground_and_bounces_",
+      "normalized_prompt": "A tennis ball hits the ground and bounces back up.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/26_a_tennis_ball_hits_the_ground_and_bounces_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/26_a_tennis_ball_hits_the_ground_and_bounces_.mp4",
+        "returncode": 0,
+        "duration_sec": 81.73,
+        "stdout_tail": ";159m[Genesis] [13:12:55] [INFO] Running at \u001b[38;5;121m8.86\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:56] [INFO] Running at \u001b[38;5;121m8.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:56] [INFO] Running at \u001b[38;5;121m8.76\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:56] [INFO] Running at \u001b[38;5;121m8.91\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:56] [INFO] Running at \u001b[38;5;121m8.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:56] [INFO] Running at \u001b[38;5;121m8.81\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:56] [INFO] Running at \u001b[38;5;121m8.94\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:57] [INFO] Running at \u001b[38;5;121m8.72\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:57] [INFO] Running at \u001b[38;5;121m8.87\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:57] [INFO] Running at \u001b[38;5;121m9.01\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:57] [INFO] Running at \u001b[38;5;121m8.78\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:57] [INFO] Running at \u001b[38;5;121m8.93\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:57] [INFO] Running at \u001b[38;5;121m9.06\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:57] [INFO] Running at \u001b[38;5;121m8.77\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:58] [INFO] Running at \u001b[38;5;121m8.80\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:58] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/26_a_tennis_ball_hits_the_ground_and_bounces_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:12:59] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/26_a_tennis_ball_hits_the_ground_and_bounces_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/26_a_tennis_ball_hits_the_ground_and_bounces__final.png\n\u001b[38;5;159m[Genesis] [13:12:59] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/26_a_tennis_ball_hits_the_ground_and_bounces_.json"
+      }
+    },
+    {
+      "id": "27",
+      "difficulty": "低",
+      "original_prompt": "A basketball is thrown against a wall and bounces back.",
+      "source": "31",
+      "table": "4",
+      "slug": "27_a_basketball_like_ball_is_thrown_against_a",
+      "normalized_prompt": "A basketball-like ball is thrown against a fixed wall and bounces back.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/27_a_basketball_like_ball_is_thrown_against_a.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/27_a_basketball_like_ball_is_thrown_against_a.mp4",
+        "returncode": 0,
+        "duration_sec": 104.14,
+        "stdout_tail": ";159m[Genesis] [13:14:38] [INFO] Running at \u001b[38;5;121m4.97\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:38] [INFO] Running at \u001b[38;5;121m4.84\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:38] [INFO] Running at \u001b[38;5;121m4.91\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:39] [INFO] Running at \u001b[38;5;121m4.97\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:39] [INFO] Running at \u001b[38;5;121m4.84\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:39] [INFO] Running at \u001b[38;5;121m4.91\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:39] [INFO] Running at \u001b[38;5;121m4.98\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:40] [INFO] Running at \u001b[38;5;121m4.85\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:40] [INFO] Running at \u001b[38;5;121m4.92\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:40] [INFO] Running at \u001b[38;5;121m4.99\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:40] [INFO] Running at \u001b[38;5;121m4.87\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:41] [INFO] Running at \u001b[38;5;121m4.93\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:41] [INFO] Running at \u001b[38;5;121m5.00\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:41] [INFO] Running at \u001b[38;5;121m4.88\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:41] [INFO] Running at \u001b[38;5;121m4.95\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:41] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/27_a_basketball_like_ball_is_thrown_against_a.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:14:42] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/27_a_basketball_like_ball_is_thrown_against_a.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/27_a_basketball_like_ball_is_thrown_against_a_final.png\n\u001b[38;5;159m[Genesis] [13:14:42] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1900,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/27_a_basketball_like_ball_is_thrown_against_a.json"
+      }
+    },
+    {
+      "id": "28",
+      "difficulty": "低",
+      "original_prompt": "Two billiard balls collide.",
+      "source": "33",
+      "table": "4",
+      "slug": "28_two_billiard_like_soft_balls_collide",
+      "normalized_prompt": "Two billiard-like soft balls collide.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/28_two_billiard_like_soft_balls_collide.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/28_two_billiard_like_soft_balls_collide.mp4",
+        "returncode": 0,
+        "duration_sec": 89.29,
+        "stdout_tail": "9m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:07] [INFO] Running at \u001b[38;5;121m5.76\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:08] [INFO] Running at \u001b[38;5;121m5.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:08] [INFO] Running at \u001b[38;5;121m5.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:08] [INFO] Running at \u001b[38;5;121m5.76\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:08] [INFO] Running at \u001b[38;5;121m5.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:08] [INFO] Running at \u001b[38;5;121m5.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:09] [INFO] Running at \u001b[38;5;121m5.76\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:09] [INFO] Running at \u001b[38;5;121m5.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:09] [INFO] Running at \u001b[38;5;121m5.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:09] [INFO] Running at \u001b[38;5;121m5.76\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:10] [INFO] Running at \u001b[38;5;121m5.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:10] [INFO] Running at \u001b[38;5;121m5.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:10] [INFO] Running at \u001b[38;5;121m5.75\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:10] [INFO] Running at \u001b[38;5;121m5.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:10] [INFO] Running at \u001b[38;5;121m5.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:10] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/28_two_billiard_like_soft_balls_collide.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:16:12] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/28_two_billiard_like_soft_balls_collide.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/28_two_billiard_like_soft_balls_collide_final.png\n\u001b[38;5;159m[Genesis] [13:16:12] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1762,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/28_two_billiard_like_soft_balls_collide.json"
+      }
+    },
+    {
+      "id": "29",
+      "difficulty": "中",
+      "original_prompt": "Two billiard balls collide on the table and separate.",
+      "source": "31",
+      "table": "4",
+      "slug": "29_two_billiard_like_balls_collide_on_a_fixed",
+      "normalized_prompt": "Two billiard-like balls collide on a fixed table and separate.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/29_two_billiard_like_balls_collide_on_a_fixed.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/29_two_billiard_like_balls_collide_on_a_fixed.mp4",
+        "returncode": 0,
+        "duration_sec": 94.4,
+        "stdout_tail": ";159m[Genesis] [13:17:42] [INFO] Running at \u001b[38;5;121m5.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:43] [INFO] Running at \u001b[38;5;121m5.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:43] [INFO] Running at \u001b[38;5;121m5.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:43] [INFO] Running at \u001b[38;5;121m5.29\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:43] [INFO] Running at \u001b[38;5;121m5.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:43] [INFO] Running at \u001b[38;5;121m5.21\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:44] [INFO] Running at \u001b[38;5;121m5.28\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:44] [INFO] Running at \u001b[38;5;121m5.14\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:44] [INFO] Running at \u001b[38;5;121m5.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:44] [INFO] Running at \u001b[38;5;121m5.31\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:45] [INFO] Running at \u001b[38;5;121m5.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:45] [INFO] Running at \u001b[38;5;121m5.25\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:45] [INFO] Running at \u001b[38;5;121m5.32\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:45] [INFO] Running at \u001b[38;5;121m5.19\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:45] [INFO] Running at \u001b[38;5;121m5.26\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:45] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/29_two_billiard_like_balls_collide_on_a_fixed.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:17:46] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/29_two_billiard_like_balls_collide_on_a_fixed.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/29_two_billiard_like_balls_collide_on_a_fixed_final.png\n\u001b[38;5;159m[Genesis] [13:17:46] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1895,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/29_two_billiard_like_balls_collide_on_a_fixed.json"
+      }
+    },
+    {
+      "id": "30",
+      "difficulty": "中",
+      "original_prompt": "A bowling ball rolls straight down the lane, hitting and knocking down all the pins.",
+      "source": "31",
+      "table": "4",
+      "slug": "30_a_bowling_ball_rolls_down_a_lane_and_hits_",
+      "normalized_prompt": "A bowling ball rolls down a lane and hits a row of upright cylinders.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/30_a_bowling_ball_rolls_down_a_lane_and_hits_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/30_a_bowling_ball_rolls_down_a_lane_and_hits_.mp4",
+        "returncode": 0,
+        "duration_sec": 103.02,
+        "stdout_tail": ";159m[Genesis] [13:19:24] [INFO] Running at \u001b[38;5;121m4.74\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:25] [INFO] Running at \u001b[38;5;121m4.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:25] [INFO] Running at \u001b[38;5;121m4.67\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:25] [INFO] Running at \u001b[38;5;121m4.73\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:25] [INFO] Running at \u001b[38;5;121m4.60\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:26] [INFO] Running at \u001b[38;5;121m4.66\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:26] [INFO] Running at \u001b[38;5;121m4.73\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:26] [INFO] Running at \u001b[38;5;121m4.60\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:26] [INFO] Running at \u001b[38;5;121m4.66\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:27] [INFO] Running at \u001b[38;5;121m4.72\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:27] [INFO] Running at \u001b[38;5;121m4.59\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:27] [INFO] Running at \u001b[38;5;121m4.65\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:27] [INFO] Running at \u001b[38;5;121m4.71\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:28] [INFO] Running at \u001b[38;5;121m4.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:28] [INFO] Running at \u001b[38;5;121m4.69\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:28] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/30_a_bowling_ball_rolls_down_a_lane_and_hits_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:19:29] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/30_a_bowling_ball_rolls_down_a_lane_and_hits_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/30_a_bowling_ball_rolls_down_a_lane_and_hits__final.png\n\u001b[38;5;159m[Genesis] [13:19:29] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/30_a_bowling_ball_rolls_down_a_lane_and_hits_.json"
+      }
+    },
+    {
+      "id": "31",
+      "difficulty": "中",
+      "original_prompt": "A light-colored wooden tabletop with two pipes at the edges. A blue and yellow tennis ball roll out of the pipes and towards each other.",
+      "source": "35",
+      "table": "4",
+      "slug": "31_two_tennis_balls_roll_out_from_opposite_pi",
+      "normalized_prompt": "Two tennis balls roll out from opposite pipes on a tabletop and move toward each other.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/31_two_tennis_balls_roll_out_from_opposite_pi.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/31_two_tennis_balls_roll_out_from_opposite_pi.mp4",
+        "returncode": 0,
+        "duration_sec": 93.29,
+        "stdout_tail": ";159m[Genesis] [13:20:58] [INFO] Running at \u001b[38;5;121m5.20\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:20:58] [INFO] Running at \u001b[38;5;121m5.07\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:20:59] [INFO] Running at \u001b[38;5;121m5.14\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:20:59] [INFO] Running at \u001b[38;5;121m5.20\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:20:59] [INFO] Running at \u001b[38;5;121m5.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:20:59] [INFO] Running at \u001b[38;5;121m5.17\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:20:59] [INFO] Running at \u001b[38;5;121m5.23\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:00] [INFO] Running at \u001b[38;5;121m5.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:00] [INFO] Running at \u001b[38;5;121m5.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:00] [INFO] Running at \u001b[38;5;121m5.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:00] [INFO] Running at \u001b[38;5;121m5.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:01] [INFO] Running at \u001b[38;5;121m5.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:01] [INFO] Running at \u001b[38;5;121m5.22\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:01] [INFO] Running at \u001b[38;5;121m5.09\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:01] [INFO] Running at \u001b[38;5;121m5.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:01] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/31_two_tennis_balls_roll_out_from_opposite_pi.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:21:02] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/31_two_tennis_balls_roll_out_from_opposite_pi.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/31_two_tennis_balls_roll_out_from_opposite_pi_final.png\n\u001b[38;5;159m[Genesis] [13:21:02] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1895,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/31_two_tennis_balls_roll_out_from_opposite_pi.json"
+      }
+    },
+    {
+      "id": "32",
+      "difficulty": "高",
+      "original_prompt": "A large rock rolls down a hill, hitting a small rock and causing both to roll.",
+      "source": "31",
+      "table": "4",
+      "slug": "32_a_large_ball_rolls_down_a_ramp_and_hits_a_",
+      "normalized_prompt": "A large ball rolls down a ramp and hits a smaller ball.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/32_a_large_ball_rolls_down_a_ramp_and_hits_a_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/32_a_large_ball_rolls_down_a_ramp_and_hits_a_.mp4",
+        "returncode": 0,
+        "duration_sec": 91.03,
+        "stdout_tail": ";159m[Genesis] [13:22:29] [INFO] Running at \u001b[38;5;121m5.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:30] [INFO] Running at \u001b[38;5;121m5.50\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:30] [INFO] Running at \u001b[38;5;121m5.56\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:30] [INFO] Running at \u001b[38;5;121m5.62\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:30] [INFO] Running at \u001b[38;5;121m5.50\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:31] [INFO] Running at \u001b[38;5;121m5.56\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:31] [INFO] Running at \u001b[38;5;121m5.63\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:31] [INFO] Running at \u001b[38;5;121m5.50\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:31] [INFO] Running at \u001b[38;5;121m5.56\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:31] [INFO] Running at \u001b[38;5;121m5.63\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:32] [INFO] Running at \u001b[38;5;121m5.49\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:32] [INFO] Running at \u001b[38;5;121m5.55\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:32] [INFO] Running at \u001b[38;5;121m5.63\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:32] [INFO] Running at \u001b[38;5;121m5.49\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:32] [INFO] Running at \u001b[38;5;121m5.58\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:32] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/32_a_large_ball_rolls_down_a_ramp_and_hits_a_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:22:33] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/32_a_large_ball_rolls_down_a_ramp_and_hits_a_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/32_a_large_ball_rolls_down_a_ramp_and_hits_a__final.png\n\u001b[38;5;159m[Genesis] [13:22:34] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/32_a_large_ball_rolls_down_a_ramp_and_hits_a_.json"
+      }
+    },
+    {
+      "id": "33",
+      "difficulty": "高",
+      "original_prompt": "Two toy cars collide on a track, causing one to spin while the other continues in a new direction",
+      "source": "33",
+      "table": "4",
+      "slug": "33_two_toy_car_like_soft_blocks_collide_on_a_",
+      "normalized_prompt": "Two toy-car-like soft blocks collide on a track.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/33_two_toy_car_like_soft_blocks_collide_on_a_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/33_two_toy_car_like_soft_blocks_collide_on_a_.mp4",
+        "returncode": 0,
+        "duration_sec": 81.39,
+        "stdout_tail": ";159m[Genesis] [13:23:53] [INFO] Running at \u001b[38;5;121m8.34\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:53] [INFO] Running at \u001b[38;5;121m8.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:53] [INFO] Running at \u001b[38;5;121m8.39\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:53] [INFO] Running at \u001b[38;5;121m8.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:53] [INFO] Running at \u001b[38;5;121m8.41\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:53] [INFO] Running at \u001b[38;5;121m8.61\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:53] [INFO] Running at \u001b[38;5;121m8.81\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Running at \u001b[38;5;121m8.60\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Running at \u001b[38;5;121m8.80\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Running at \u001b[38;5;121m8.99\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Running at \u001b[38;5;121m8.77\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Running at \u001b[38;5;121m8.98\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Running at \u001b[38;5;121m9.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Running at \u001b[38;5;121m8.93\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Running at \u001b[38;5;121m9.12\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:54] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/33_two_toy_car_like_soft_blocks_collide_on_a_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:23:55] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/33_two_toy_car_like_soft_blocks_collide_on_a_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/33_two_toy_car_like_soft_blocks_collide_on_a__final.png\n\u001b[38;5;159m[Genesis] [13:23:55] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 1780,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/33_two_toy_car_like_soft_blocks_collide_on_a_.json"
+      }
+    },
+    {
+      "id": "34",
+      "difficulty": "高",
+      "original_prompt": "A row of colorful wooden blocks lined up on a wooden table with a wooden stick attached to a black rotating platform. The platform rotates clockwise and the wooden stick hits the first block as it rotates.",
+      "source": "35",
+      "table": "4",
+      "slug": "34_a_moving_stick_sweeps_into_a_row_of_small_",
+      "normalized_prompt": "A moving stick sweeps into a row of small blocks on a fixed tabletop.",
+      "mpm": {
+        "ok": true,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_json/34_a_moving_stick_sweeps_into_a_row_of_small_.json",
+        "video": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/34_a_moving_stick_sweeps_into_a_row_of_small_.mp4",
+        "returncode": 0,
+        "duration_sec": 70.83,
+        "stdout_tail": ";159m[Genesis] [13:25:02] [INFO] Running at \u001b[38;5;121m6.12\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:02] [INFO] Running at \u001b[38;5;121m6.06\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:03] [INFO] Running at \u001b[38;5;121m6.08\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:03] [INFO] Running at \u001b[38;5;121m6.15\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:03] [INFO] Running at \u001b[38;5;121m6.10\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:03] [INFO] Running at \u001b[38;5;121m6.13\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:03] [INFO] Running at \u001b[38;5;121m6.17\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:03] [INFO] Running at \u001b[38;5;121m6.11\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:04] [INFO] Running at \u001b[38;5;121m6.14\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:04] [INFO] Running at \u001b[38;5;121m6.18\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:04] [INFO] Running at \u001b[38;5;121m6.13\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:04] [INFO] Running at \u001b[38;5;121m6.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:04] [INFO] Running at \u001b[38;5;121m6.20\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:04] [INFO] Running at \u001b[38;5;121m6.14\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:05] [INFO] Running at \u001b[38;5;121m6.16\u001b[0m\u001b[38;5;159m FPS.\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:05] [INFO] Saving video to \u001b[38;5;121m\"/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/34_a_moving_stick_sweeps_into_a_row_of_small_.mp4\"\u001b[0m\u001b[38;5;159m...\u001b[0m\n\u001b[38;5;159m[Genesis] [13:25:06] [INFO] Video saved.\u001b[0m\nSaved video: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/34_a_moving_stick_sweeps_into_a_row_of_small_.mp4\nSaved final RGB: /mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos/34_a_moving_stick_sweeps_into_a_row_of_small__final.png\n\u001b[38;5;159m[Genesis] [13:25:06] [INFO] 💤 Exiting Genesis and caching compiled kernels...\u001b[0m\n",
+        "stderr_tail": "/mnt/hdd/gs_dev/anaconda3/envs/agsim/lib/python3.11/site-packages/quadrants/_test_tools/warnings_helper.py:11: UserWarning: cannot create weak reference to 'tuple' object. Template mapper caching disabled.\n  warnings.warn(message)\n"
+      },
+      "tests": {
+        "ok": true,
+        "stage": "script_build",
+        "script_chars": 2015,
+        "json": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/tests_json/34_a_moving_stick_sweeps_into_a_row_of_small_.json"
+      }
+    }
+  ]
+}

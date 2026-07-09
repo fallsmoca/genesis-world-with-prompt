@@ -92,3 +92,20 @@ Do NOT ask when:
 | [CODING_CONVENTIONS.md](.github/contributing/CODING_CONVENTIONS.md) | Code style and patterns |
 | [EXAMPLES.md](.github/contributing/EXAMPLES.md) | Examples reference |
 | [PULL_REQUESTS.md](.github/contributing/PULL_REQUESTS.md) | PR guidelines |
+
+
+## Project documentation skills
+
+This repository uses three Codex skills to keep project state recoverable across sessions:
+
+- `progress-doc`: update `docs/progress/PROGRESS.md` with daily concrete progress, experiments, results, blockers, decisions, and next actions.
+- `goal-doc`: update `docs/GOALS.md` with final goals, stage goals, milestones, acceptance criteria, metrics, non-goals, and priority changes.
+- `baseline-doc`: update `docs/baselines/BASELINES.md` and `baselines/<baseline-id>/` with reproducible baseline code state, configs, commands, logs, metrics, and recovery instructions.
+
+When the user explicitly mentions progress, goals, or baseline maintenance, activate the corresponding skill. Keep the three documents separated:
+
+- Progress = what happened today.
+- Goals = what the project should achieve.
+- Baselines = reproducible code/config/checkpoint state for comparison and continuation.
+
+Never invent experiment results, metrics, commit hashes, checkpoints, or file paths. If information is missing, mark it as `待确认`.

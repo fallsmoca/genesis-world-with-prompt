@@ -1,0 +1,190 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 16,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -2,
+        -2,
+        -0.2
+      ],
+      "upper_bound": [
+        2,
+        2,
+        3.0
+      ],
+      "grid_density": 64
+    },
+    "viewer_options": {
+      "camera_pos": [
+        2.5,
+        2.5,
+        1.8
+      ],
+      "camera_lookat": [
+        0,
+        0,
+        0.8
+      ],
+      "camera_fov": 40
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      }
+    },
+    {
+      "name": "table",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            0.0,
+            0.0,
+            0.75
+          ],
+          "size": [
+            0.8,
+            0.6,
+            0.04
+          ],
+          "fixed": true
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "fixed": true,
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.6,
+            0.4,
+            0.2,
+            1.0
+          ],
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "book",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            0.25,
+            0.0,
+            0.77
+          ],
+          "size": [
+            0.25,
+            0.18,
+            0.04
+          ]
+        }
+      },
+      "material": {
+        "type": "mpm.elastoplastic",
+        "params": {
+          "E": 500000,
+          "nu": 0.3,
+          "rho": 800
+        }
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.1,
+            0.3,
+            0.7,
+            1.0
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "emitters": [],
+  "cameras": [
+    {
+      "name": "output_cam",
+      "params": {
+        "pos": [
+          2.5,
+          2.5,
+          1.8
+        ],
+        "lookat": [
+          0,
+          0,
+          0.8
+        ],
+        "fov": 40,
+        "res": [
+          640,
+          480
+        ],
+        "model": "pinhole"
+      }
+    }
+  ],
+  "lights": [],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [
+    {
+      "type": "set_velocity",
+      "entity": "book",
+      "value": [
+        0.5,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "run": {
+    "horizon": 300,
+    "actions": []
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results",
+    "name": "book_slides_off_table",
+    "fps": 12,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true,
+    "render_every": 10
+  }
+}

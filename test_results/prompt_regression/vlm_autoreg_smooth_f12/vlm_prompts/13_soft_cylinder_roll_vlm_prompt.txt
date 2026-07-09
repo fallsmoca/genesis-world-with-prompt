@@ -1,0 +1,60 @@
+你是一个用于 Genesis MPM JSON DSL 的视觉-物理评审模型。
+
+请查看 final RGB 图像，并结合 JSON 初始设定，判断这个场景是否需要修正初始物理参数。重点检查：
+
+1. 主体是否太小、太远、太暗或偏离画面中心。
+2. 粒子/液体/沙/雪是否足够可见。
+3. 弹跳、碰撞、滑动、倾倒等动作是否应该提高初始速度或延长 horizon。
+4. camera pos/lookat/fov 是否需要调整。
+5. emitter droplet_size/speed/stop/every 是否需要调整。
+6. MPM bounds、初始高度、物体半径/尺寸是否合理。
+
+场景：13_soft_cylinder_roll
+JSON 文件：/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/13_soft_cylinder_roll.json
+final RGB：/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/13_soft_cylinder_roll_final.png
+
+自动指标：
+```json
+{
+  "image_metrics": {
+    "exists": true,
+    "width": 960,
+    "height": 640,
+    "foreground_fraction": 0.28758,
+    "bbox_area_fraction": 0.70781,
+    "brightness": 0.16927,
+    "contrast": 0.08077,
+    "foreground_center": [
+      0.4968,
+      0.1955
+    ],
+    "foreground_bbox": [
+      0,
+      0,
+      959,
+      452
+    ]
+  },
+  "video_stats": {
+    "horizon": 500,
+    "render_every": 10,
+    "fps": 12.0,
+    "expected_frames": 50,
+    "expected_duration_sec": 4.167,
+    "video_size_kb": 287.1
+  }
+}
+```
+
+规则模型初步判断：
+- 自动指标没有发现明显问题
+
+请只输出 JSON：
+{
+  "verdict": "keep|revise",
+  "problems": ["..."],
+  "patch_suggestions": [
+    {"path": "cameras[0].params.fov", "old": 40, "new": 35, "reason": "..."}
+  ],
+  "next_prompt_rule": "..."
+}

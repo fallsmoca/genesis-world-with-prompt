@@ -1,0 +1,935 @@
+{
+  "records": [
+    {
+      "name": "01_soft_ball_drop",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/01_soft_ball_drop.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/01_soft_ball_drop_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/01_soft_ball_drop.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/01_soft_ball_drop_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/01_soft_ball_drop_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.28701,
+        "bbox_area_fraction": 0.54375,
+        "brightness": 0.16774,
+        "contrast": 0.07785,
+        "foreground_center": [
+          0.4995,
+          0.1905
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          347
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 305.8
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "02_tennis_ball_throw",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/02_tennis_ball_throw.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/02_tennis_ball_throw_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/02_tennis_ball_throw.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/02_tennis_ball_throw_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/02_tennis_ball_throw_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.28292,
+        "bbox_area_fraction": 0.50156,
+        "brightness": 0.16778,
+        "contrast": 0.07587,
+        "foreground_center": [
+          0.5003,
+          0.1861
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          320
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 238.6
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "03_two_soft_balls_collide",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/03_two_soft_balls_collide.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/03_two_soft_balls_collide_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/03_two_soft_balls_collide.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/03_two_soft_balls_collide_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/03_two_soft_balls_collide_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.29513,
+        "bbox_area_fraction": 0.63906,
+        "brightness": 0.17124,
+        "contrast": 0.08669,
+        "foreground_center": [
+          0.4987,
+          0.2016
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          408
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 449.6
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "04_water_pour_box",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/04_water_pour_box.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/04_water_pour_box_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/04_water_pour_box.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/04_water_pour_box_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/04_water_pour_box_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.28965,
+        "bbox_area_fraction": 0.84688,
+        "brightness": 0.16959,
+        "contrast": 0.07845,
+        "foreground_center": [
+          0.4994,
+          0.1982
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          541
+        ]
+      },
+      "video_stats": {
+        "horizon": 600,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 60,
+        "expected_duration_sec": 5.0,
+        "video_size_kb": 283.9
+      },
+      "reasons": [
+        "发射器场景的视频体积偏低，粒子流可能不够明显"
+      ],
+      "recommendations": [
+        "提高 droplet_size/speed/stop，保证有足够粒子进入画面"
+      ],
+      "patches": [
+        "liquid_spout: droplet_size 0.04 -> 0.0500",
+        "liquid_spout: speed 1.0 -> 1.2000",
+        "liquid_spout: stop 200 -> 300"
+      ],
+      "needs_revision": true
+    },
+    {
+      "name": "05_sand_pile",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/05_sand_pile.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/05_sand_pile_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/05_sand_pile.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/05_sand_pile_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/05_sand_pile_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 480,
+        "height": 360,
+        "foreground_fraction": 0.22192,
+        "bbox_area_fraction": 0.92778,
+        "brightness": 0.44208,
+        "contrast": 0.19222,
+        "foreground_center": [
+          0.4988,
+          0.1154
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          479,
+          333
+        ]
+      },
+      "video_stats": {
+        "horizon": 700,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 70,
+        "expected_duration_sec": 5.833,
+        "video_size_kb": 143.7
+      },
+      "reasons": [
+        "前景中心偏离画面中心：[0.4988, 0.1154]",
+        "mp4 文件较小：143.7 KB，可能运动量/可见粒子较少",
+        "发射器场景的视频体积偏低，粒子流可能不够明显"
+      ],
+      "recommendations": [
+        "调整 camera lookat 到主要交互区域",
+        "增加初始速度、发射速度、发射持续时间，或拉近相机",
+        "提高 droplet_size/speed/stop，保证有足够粒子进入画面"
+      ],
+      "patches": [
+        "output_cam: camera pos [2.5, 2.5, 1.5] -> [1.8, 1.8, 1.22]",
+        "output_cam: camera fov 40 -> 35.0",
+        "sand_stream: droplet_size 0.04 -> 0.0500",
+        "sand_stream: speed 0.8 -> 0.9600",
+        "sand_stream: stop 400 -> 500"
+      ],
+      "needs_revision": true
+    },
+    {
+      "name": "06_snowball_fall",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/06_snowball_fall.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/06_snowball_fall_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/06_snowball_fall.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/06_snowball_fall_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/06_snowball_fall_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.28316,
+        "bbox_area_fraction": 0.64219,
+        "brightness": 0.16851,
+        "contrast": 0.08012,
+        "foreground_center": [
+          0.4995,
+          0.188
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          410
+        ]
+      },
+      "video_stats": {
+        "horizon": 400,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 40,
+        "expected_duration_sec": 3.333,
+        "video_size_kb": 204.0
+      },
+      "reasons": [
+        "视频帧数/时长偏低：40 frames, 3.33s"
+      ],
+      "recommendations": [
+        "增加 horizon 或降低 render_every，保持 fps=12"
+      ],
+      "patches": [
+        "run.horizon 400 -> 600"
+      ],
+      "needs_revision": true
+    },
+    {
+      "name": "07_clay_cube_drop",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/07_clay_cube_drop.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/07_clay_cube_drop_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/07_clay_cube_drop.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/07_clay_cube_drop_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/07_clay_cube_drop_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.28834,
+        "bbox_area_fraction": 0.66875,
+        "brightness": 0.1686,
+        "contrast": 0.07922,
+        "foreground_center": [
+          0.4995,
+          0.1958
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          427
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 293.5
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "08_jelly_cube_slide",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/08_jelly_cube_slide.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/08_jelly_cube_slide_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/08_jelly_cube_slide.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/08_jelly_cube_slide_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/08_jelly_cube_slide_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.2892,
+        "bbox_area_fraction": 0.70156,
+        "brightness": 0.16857,
+        "contrast": 0.07667,
+        "foreground_center": [
+          0.4974,
+          0.1975
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          448
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 326.8
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "09_liquid_splash_ball",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/09_liquid_splash_ball.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/09_liquid_splash_ball_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/09_liquid_splash_ball.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/09_liquid_splash_ball_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/09_liquid_splash_ball_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 480,
+        "height": 360,
+        "foreground_fraction": 0.57607,
+        "bbox_area_fraction": 0.98333,
+        "brightness": 0.1788,
+        "contrast": 0.12695,
+        "foreground_center": [
+          0.4986,
+          0.4249
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          479,
+          353
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 430.1
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "10_sand_on_soft_cube",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/10_sand_on_soft_cube.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/10_sand_on_soft_cube_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/10_sand_on_soft_cube.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/10_sand_on_soft_cube_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/10_sand_on_soft_cube_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 480,
+        "height": 360,
+        "foreground_fraction": 0.312,
+        "bbox_area_fraction": 1.0,
+        "brightness": 0.172,
+        "contrast": 0.08219,
+        "foreground_center": [
+          0.5742,
+          0.2272
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          479,
+          359
+        ]
+      },
+      "video_stats": {
+        "horizon": 700,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 70,
+        "expected_duration_sec": 5.833,
+        "video_size_kb": 254.4
+      },
+      "reasons": [
+        "发射器场景的视频体积偏低，粒子流可能不够明显"
+      ],
+      "recommendations": [
+        "提高 droplet_size/speed/stop，保证有足够粒子进入画面"
+      ],
+      "patches": [
+        "sand_stream: droplet_size 0.04 -> 0.0500",
+        "sand_stream: speed 1.0 -> 1.2000",
+        "sand_stream: stop 300 -> 400"
+      ],
+      "needs_revision": true
+    },
+    {
+      "name": "11_water_stream_plate",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/11_water_stream_plate.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/11_water_stream_plate_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/11_water_stream_plate.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/11_water_stream_plate_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/11_water_stream_plate_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.35716,
+        "bbox_area_fraction": 0.85,
+        "brightness": 0.18943,
+        "contrast": 0.1278,
+        "foreground_center": [
+          0.4994,
+          0.2843
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          543
+        ]
+      },
+      "video_stats": {
+        "horizon": 700,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 70,
+        "expected_duration_sec": 5.833,
+        "video_size_kb": 1670.7
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "12_three_colored_balls",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/12_three_colored_balls.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/12_three_colored_balls_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/12_three_colored_balls.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/12_three_colored_balls_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/12_three_colored_balls_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.29185,
+        "bbox_area_fraction": 0.61562,
+        "brightness": 0.16968,
+        "contrast": 0.08312,
+        "foreground_center": [
+          0.4992,
+          0.196
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          393
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 407.7
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "13_soft_cylinder_roll",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/13_soft_cylinder_roll.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/13_soft_cylinder_roll_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/13_soft_cylinder_roll.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/13_soft_cylinder_roll_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/13_soft_cylinder_roll_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.28758,
+        "bbox_area_fraction": 0.70781,
+        "brightness": 0.16927,
+        "contrast": 0.08077,
+        "foreground_center": [
+          0.4968,
+          0.1955
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          452
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 287.1
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "14_liquid_into_bowl",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/14_liquid_into_bowl.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/14_liquid_into_bowl_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/14_liquid_into_bowl.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/14_liquid_into_bowl_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/14_liquid_into_bowl_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.0264,
+        "bbox_area_fraction": 0.18015,
+        "brightness": 0.09145,
+        "contrast": 0.08052,
+        "foreground_center": [
+          0.4969,
+          0.6199
+        ],
+        "foreground_bbox": [
+          244,
+          328,
+          714,
+          562
+        ]
+      },
+      "video_stats": {
+        "horizon": 600,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 60,
+        "expected_duration_sec": 5.0,
+        "video_size_kb": 227.9
+      },
+      "reasons": [
+        "发射器场景的视频体积偏低，粒子流可能不够明显"
+      ],
+      "recommendations": [
+        "提高 droplet_size/speed/stop，保证有足够粒子进入画面"
+      ],
+      "patches": [
+        "liquid_spout: droplet_size 0.04 -> 0.0500",
+        "liquid_spout: speed 1.0 -> 1.2000",
+        "liquid_spout: stop 400 -> 500"
+      ],
+      "needs_revision": true
+    },
+    {
+      "name": "15_snow_pile_obstacle",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/15_snow_pile_obstacle.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/15_snow_pile_obstacle_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/15_snow_pile_obstacle.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/15_snow_pile_obstacle_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/15_snow_pile_obstacle_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.30237,
+        "bbox_area_fraction": 0.67031,
+        "brightness": 0.18285,
+        "contrast": 0.12907,
+        "foreground_center": [
+          0.4994,
+          0.2095
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          428
+        ]
+      },
+      "video_stats": {
+        "horizon": 600,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 60,
+        "expected_duration_sec": 5.0,
+        "video_size_kb": 263.1
+      },
+      "reasons": [
+        "发射器场景的视频体积偏低，粒子流可能不够明显"
+      ],
+      "recommendations": [
+        "提高 droplet_size/speed/stop，保证有足够粒子进入画面"
+      ],
+      "patches": [
+        "snow_emitter: droplet_size 0.03 -> 0.0375",
+        "snow_emitter: speed 1.2 -> 1.4400"
+      ],
+      "needs_revision": true
+    },
+    {
+      "name": "16_elastic_block_wall",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/16_elastic_block_wall.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/16_elastic_block_wall_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/16_elastic_block_wall.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/16_elastic_block_wall_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/16_elastic_block_wall_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 960,
+        "height": 640,
+        "foreground_fraction": 0.30953,
+        "bbox_area_fraction": 0.69688,
+        "brightness": 0.17727,
+        "contrast": 0.09631,
+        "foreground_center": [
+          0.4912,
+          0.2196
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          959,
+          445
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 289.1
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "17_viscous_drop",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/17_viscous_drop.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/17_viscous_drop_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/17_viscous_drop.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/17_viscous_drop_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/17_viscous_drop_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 480,
+        "height": 360,
+        "foreground_fraction": 0.28038,
+        "bbox_area_fraction": 0.81944,
+        "brightness": 0.17657,
+        "contrast": 0.09828,
+        "foreground_center": [
+          0.4991,
+          0.226
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          479,
+          294
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 418.7
+      },
+      "reasons": [
+        "自动指标没有发现明显问题"
+      ],
+      "recommendations": [
+        "保持当前初始设定，仅在需要更高画质时提升 grid_density 或分辨率"
+      ],
+      "patches": [
+        "no JSON changes proposed"
+      ],
+      "needs_revision": false
+    },
+    {
+      "name": "18_sand_hourglass",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/18_sand_hourglass.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/18_sand_hourglass_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/18_sand_hourglass.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/18_sand_hourglass_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/18_sand_hourglass_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 480,
+        "height": 360,
+        "foreground_fraction": 0.04674,
+        "bbox_area_fraction": 0.3342,
+        "brightness": 0.20737,
+        "contrast": 0.15159,
+        "foreground_center": [
+          0.6779,
+          0.3356
+        ],
+        "foreground_bbox": [
+          204,
+          57,
+          453,
+          287
+        ]
+      },
+      "video_stats": {
+        "horizon": 600,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 60,
+        "expected_duration_sec": 5.0,
+        "video_size_kb": 63.4
+      },
+      "reasons": [
+        "mp4 文件较小：63.4 KB，可能运动量/可见粒子较少",
+        "发射器场景的视频体积偏低，粒子流可能不够明显"
+      ],
+      "recommendations": [
+        "增加初始速度、发射速度、发射持续时间，或拉近相机",
+        "提高 droplet_size/speed/stop，保证有足够粒子进入画面"
+      ],
+      "patches": [
+        "sand_stream: droplet_size 0.02 -> 0.0250",
+        "sand_stream: speed 0.5 -> 0.6000",
+        "sand_stream: stop 400 -> 500"
+      ],
+      "needs_revision": true
+    },
+    {
+      "name": "19_bouncy_pair",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/19_bouncy_pair.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/19_bouncy_pair_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/19_bouncy_pair.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/19_bouncy_pair_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/19_bouncy_pair_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 480,
+        "height": 360,
+        "foreground_fraction": 0.17054,
+        "bbox_area_fraction": 0.71667,
+        "brightness": 0.402,
+        "contrast": 0.14351,
+        "foreground_center": [
+          0.4972,
+          0.1093
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          479,
+          257
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 107.6
+      },
+      "reasons": [
+        "前景中心偏离画面中心：[0.4972, 0.1093]",
+        "mp4 文件较小：107.6 KB，可能运动量/可见粒子较少",
+        "碰撞/弹跳类场景运动可见性偏弱"
+      ],
+      "recommendations": [
+        "调整 camera lookat 到主要交互区域",
+        "增加初始速度、发射速度、发射持续时间，或拉近相机",
+        "提高 set_velocity，降低相机距离，确保碰撞发生在画面中心"
+      ],
+      "patches": [
+        "output_cam: camera pos [3, 3, 2] -> [2.16, 2.16, 1.58]",
+        "output_cam: camera fov 40 -> 35.0",
+        "ball_left: set_velocity [0.6, 0, 0] -> [0.81, 0.0, 0.0]",
+        "ball_right: set_velocity [-0.6, 0, 0] -> [-0.81, 0.0, 0.0]"
+      ],
+      "needs_revision": true
+    },
+    {
+      "name": "20_mixed_material_demo",
+      "source_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/20_mixed_material_demo.json",
+      "final_rgb": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/20_mixed_material_demo_final.png",
+      "video": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos/20_mixed_material_demo.mp4",
+      "candidate_json": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/candidate_json/20_mixed_material_demo_candidate.json",
+      "vlm_prompt": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/vlm_autoreg_smooth_f12/vlm_prompts/20_mixed_material_demo_vlm_prompt.txt",
+      "image_metrics": {
+        "exists": true,
+        "width": 480,
+        "height": 360,
+        "foreground_fraction": 0.33172,
+        "bbox_area_fraction": 0.85,
+        "brightness": 0.17748,
+        "contrast": 0.08644,
+        "foreground_center": [
+          0.4958,
+          0.2893
+        ],
+        "foreground_bbox": [
+          0,
+          0,
+          479,
+          305
+        ]
+      },
+      "video_stats": {
+        "horizon": 500,
+        "render_every": 10,
+        "fps": 12.0,
+        "expected_frames": 50,
+        "expected_duration_sec": 4.167,
+        "video_size_kb": 190.6
+      },
+      "reasons": [
+        "发射器场景的视频体积偏低，粒子流可能不够明显",
+        "碰撞/弹跳类场景运动可见性偏弱"
+      ],
+      "recommendations": [
+        "提高 droplet_size/speed/stop，保证有足够粒子进入画面",
+        "提高 set_velocity，降低相机距离，确保碰撞发生在画面中心"
+      ],
+      "patches": [
+        "sand_emitter: droplet_size 0.02 -> 0.0250",
+        "sand_emitter: speed 1.2 -> 1.4400",
+        "sand_emitter: stop 400 -> 480",
+        "soft_ball: set_velocity [0.5, 0, 0] -> [0.675, 0.0, 0.0]"
+      ],
+      "needs_revision": true
+    }
+  ]
+}

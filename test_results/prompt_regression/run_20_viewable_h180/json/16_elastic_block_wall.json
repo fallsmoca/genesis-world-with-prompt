@@ -1,0 +1,171 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 16,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "upper_bound": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "grid_density": 64
+    },
+    "viewer_options": {
+      "camera_pos": [
+        3.0,
+        3.0,
+        2.0
+      ],
+      "camera_lookat": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "camera_fov": 40,
+      "res": [
+        480,
+        360
+      ]
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      }
+    },
+    {
+      "name": "wall",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            0.65,
+            0.0,
+            0.5
+          ],
+          "size": [
+            0.1,
+            0.6,
+            0.7
+          ]
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "smooth",
+        "params": {
+          "color": [
+            0.6,
+            0.6,
+            0.6,
+            1.0
+          ],
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "soft_block",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            -0.6,
+            0.0,
+            0.65
+          ],
+          "size": [
+            0.3,
+            0.3,
+            0.3
+          ]
+        }
+      },
+      "material": {
+        "type": "mpm.elastic",
+        "params": {
+          "E": 50000.0,
+          "nu": 0.35,
+          "rho": 500.0
+        }
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.2,
+            0.6,
+            1.0,
+            1.0
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "cameras": [],
+  "lights": [],
+  "emitters": [],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [
+    {
+      "type": "set_velocity",
+      "entity": "soft_block",
+      "value": [
+        3.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "run": {
+    "horizon": 180,
+    "actions": [],
+    "render_every": 18
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/videos",
+    "name": "16_elastic_block_wall",
+    "fps": 5,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true,
+    "render_every": 18
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 16,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -1,
+        -1,
+        -0.2
+      ],
+      "upper_bound": [
+        1,
+        1,
+        2.2
+      ],
+      "grid_density": 32
+    },
+    "viewer_options": {
+      "camera_pos": [
+        3,
+        3,
+        2
+      ],
+      "camera_lookat": [
+        0,
+        0,
+        0.5
+      ],
+      "camera_fov": 40,
+      "res": [
+        480,
+        360
+      ]
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      }
+    },
+    {
+      "name": "left_block",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            -0.12,
+            0,
+            0.4
+          ],
+          "size": [
+            0.2,
+            0.5,
+            0.3
+          ],
+          "fixed": true
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "iron",
+        "params": {
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "right_block",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            0.12,
+            0,
+            0.4
+          ],
+          "size": [
+            0.2,
+            0.5,
+            0.3
+          ],
+          "fixed": true
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "iron",
+        "params": {
+          "vis_mode": "visual"
+        }
+      }
+    }
+  ],
+  "emitters": [
+    {
+      "name": "sand_stream",
+      "material": {
+        "type": "mpm.sand",
+        "params": {
+          "E": 200000,
+          "rho": 1200,
+          "friction_angle": 35
+        }
+      },
+      "max_particles": 30000,
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.8,
+            0.7,
+            0.2,
+            1
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "name": "output_cam",
+      "type": "perspective",
+      "params": {
+        "res": [
+          480,
+          360
+        ],
+        "model": "pinhole"
+      }
+    }
+  ],
+  "lights": [],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [],
+  "run": {
+    "horizon": 600,
+    "actions": [
+      {
+        "type": "emit",
+        "emitter": "sand_stream",
+        "params": {
+          "droplet_shape": "circle",
+          "droplet_size": 0.02,
+          "pos": [
+            0,
+            0,
+            0.7
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "speed": 0.5,
+          "theta": 0.1
+        },
+        "start": 0,
+        "every": 1,
+        "stop": 400
+      }
+    ],
+    "render_every": 10
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos",
+    "name": "18_sand_hourglass",
+    "fps": 12,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true,
+    "render_every": 10
+  }
+}

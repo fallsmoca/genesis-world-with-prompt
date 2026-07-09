@@ -1,0 +1,171 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.002,
+      "substeps": 20
+    },
+    "mpm_options": {
+      "lower_bound": [-1.0, -1.0, 0.0],
+      "upper_bound": [1.0, 1.0, 1.5],
+      "grid_density": 64,
+      "enable_CPIC": true
+    },
+    "viewer_options": {
+      "camera_pos": [1.5, 0.0, 0.8],
+      "camera_lookat": [0.0, 0.0, 0.4],
+      "camera_fov": 35,
+      "res": [960, 640]
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": true,
+      "rendered_envs_idx": [0]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      }
+    },
+    {
+      "name": "rigid_box",
+      "material": {
+        "type": "rigid",
+        "params": {
+          "needs_coup": true,
+          "coup_friction": 0.4
+        }
+      },
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [0.0, 0.0, 0.55],
+          "size": [0.12, 0.12, 0.05],
+          "fixed": false
+        }
+      }
+    },
+    {
+      "name": "soft_cube",
+      "material": {
+        "type": "mpm.elastic",
+        "params": {
+          "E": 50000,
+          "nu": 0.3,
+          "rho": 1000
+        }
+      },
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [0.0, 0.0, 0.35],
+          "size": [0.15, 0.15, 0.15]
+        }
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [1.0, 0.45, 0.45, 1.0],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "emitters": [
+    {
+      "name": "sand_stream",
+      "material": {
+        "type": "mpm.sand",
+        "params": {
+          "friction_angle": 45
+        }
+      },
+      "max_particles": 200000,
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [1.0, 0.9, 0.6, 1.0],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "name": "debug_cam",
+      "params": {
+        "res": [640, 480],
+        "pos": [1.5, 0.0, 1.0],
+        "lookat": [0.0, 0.0, 0.4],
+        "fov": 35,
+        "GUI": false
+      }
+    }
+  ],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [
+    {
+      "type": "particle_constraint",
+      "entity": "soft_cube",
+      "rigid_entity": "rigid_box",
+      "bbox_min": [-0.08, -0.08, 0.41],
+      "bbox_max": [0.08, 0.08, 0.44],
+      "link_idx": 0,
+      "stiffness": 100000
+    }
+  ],
+  "run": {
+    "horizon": 500,
+    "render_every": 50,
+    "actions": [
+      {
+        "type": "set_qpos",
+        "entity": "rigid_box",
+        "qpos": {
+          "type": "triangle",
+          "base": [0.0, 0.0, 0.55, 1.0, 0.0, 0.0, 0.0],
+          "amplitude": [0.0, 0.0, 0.15, 0.0, 0.0, 0.0, 0.0],
+          "period": 200
+        }
+      },
+      {
+        "type": "emit",
+        "emitter": "sand_stream",
+        "start": 0,
+        "stop": 180,
+        "every": 1,
+        "params": {
+          "pos": [0.3, 0.0, 1.35],
+          "direction": {
+            "type": "sine",
+            "base": [0.0, 0.0, -1.0],
+            "amplitude": [0.0, 0.35, 0.0],
+            "omega": 0.1
+          },
+          "speed": 4.0,
+          "droplet_shape": "rectangle",
+          "droplet_size": [0.03, 0.05]
+        }
+      }
+    ]
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results",
+    "name": "mpm_constraint_sand",
+    "fps": 60,
+    "render_every": 1,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true
+  }
+}

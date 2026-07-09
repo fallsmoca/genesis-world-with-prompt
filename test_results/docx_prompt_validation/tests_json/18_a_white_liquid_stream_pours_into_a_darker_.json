@@ -1,0 +1,64 @@
+{
+  "objects": [
+    {
+      "id": "ground",
+      "type": "Plane",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "material": "Rigid"
+    },
+    {
+      "id": "floor_box",
+      "type": "Box",
+      "pos": [
+        0,
+        0,
+        0.05
+      ],
+      "size": [
+        0.7,
+        0.5,
+        0.1
+      ],
+      "material": "Rigid",
+      "fixed": true
+    }
+  ],
+  "emitters": [
+    {
+      "id": "stream",
+      "pos": [
+        0,
+        0,
+        1.2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "fluid": "MPM.Liquid",
+      "speed": 2.0
+    }
+  ],
+  "simulation": {
+    "dt": 0.005,
+    "gravity": [
+      0,
+      0,
+      -9.81
+    ]
+  },
+  "camera": {
+    "view": "corner"
+  },
+  "output": {
+    "filename": "18_a_white_liquid_stream_pours_into_a_darker_",
+    "duration": 0.3,
+    "render_every": 2,
+    "fps": 24
+  }
+}

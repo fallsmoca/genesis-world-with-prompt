@@ -1,0 +1,203 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.002,
+      "substeps": 10,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -2.5,
+        -2.5,
+        -0.2
+      ],
+      "upper_bound": [
+        2.5,
+        2.5,
+        3.5
+      ],
+      "grid_density": 64
+    },
+    "viewer_options": {
+      "camera_pos": [
+        3.0,
+        3.0,
+        2.0
+      ],
+      "camera_lookat": [
+        0,
+        0,
+        0.8
+      ],
+      "camera_fov": 40,
+      "res": [
+        640,
+        480
+      ]
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      }
+    },
+    {
+      "name": "tabletop",
+      "morph": {
+        "type": "box",
+        "params": {
+          "size": [
+            1.2,
+            0.8,
+            0.08
+          ],
+          "fixed": true,
+          "pos": [
+            0.0,
+            0.0,
+            0.71
+          ]
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "smooth",
+        "params": {
+          "color": [
+            0.6,
+            0.4,
+            0.2,
+            1.0
+          ],
+          "vis_mode": "visual"
+        }
+      },
+      "fixed": true,
+      "placement": {
+        "top_z": 0.75
+      }
+    },
+    {
+      "name": "book",
+      "morph": {
+        "type": "box",
+        "params": {
+          "size": [
+            0.25,
+            0.18,
+            0.04
+          ]
+        }
+      },
+      "material": {
+        "type": "mpm.elastoplastic",
+        "params": {
+          "E": 100000,
+          "nu": 0.3,
+          "rho": 800,
+          "use_von_mises": true,
+          "von_mises_yield_stress": 30000,
+          "yield_lower": 0.005,
+          "yield_higher": 0.005
+        }
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.2,
+            0.4,
+            0.8,
+            1.0
+          ],
+          "vis_mode": "particle"
+        }
+      },
+      "support": {
+        "entity": "tabletop",
+        "clearance": 0.01,
+        "edge": "x+",
+        "overhang": 0.04
+      }
+    }
+  ],
+  "emitters": [],
+  "cameras": [
+    {
+      "name": "output_cam",
+      "params": {
+        "pos": [
+          3.0,
+          3.0,
+          2.0
+        ],
+        "lookat": [
+          0,
+          0,
+          0.8
+        ],
+        "fov": 40,
+        "res": [
+          640,
+          480
+        ],
+        "model": "pinhole"
+      }
+    }
+  ],
+  "lights": [],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [
+    {
+      "type": "set_velocity",
+      "entity": "book",
+      "value": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "run": {
+    "horizon": 360,
+    "render_every": 12,
+    "actions": []
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results",
+    "name": "book_slides_off_table",
+    "fps": 12,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true,
+    "render_every": 12
+  }
+}

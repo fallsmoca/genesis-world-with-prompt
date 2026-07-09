@@ -1,0 +1,48 @@
+{
+  "objects": [
+    {
+      "id": "ground",
+      "type": "Plane",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "material": "Rigid"
+    },
+    {
+      "id": "ball",
+      "type": "Sphere",
+      "pos": [
+        -0.3,
+        0,
+        0.8
+      ],
+      "radius": 0.15,
+      "material": "MPM.Elastic",
+      "material_params": {
+        "E": 80000,
+        "nu": 0.3,
+        "rho": 600
+      }
+    }
+  ],
+  "emitters": [],
+  "simulation": {
+    "dt": 0.005,
+    "gravity": [
+      0,
+      0,
+      -9.81
+    ]
+  },
+  "camera": {
+    "view": "corner"
+  },
+  "output": {
+    "filename": "11_a_water_filled_soft_cube_is_squeezed_by_a_",
+    "duration": 0.3,
+    "render_every": 2,
+    "fps": 24
+  }
+}

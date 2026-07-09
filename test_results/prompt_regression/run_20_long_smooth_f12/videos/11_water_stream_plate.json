@@ -1,0 +1,179 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 16,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -1,
+        -1,
+        -0.2
+      ],
+      "upper_bound": [
+        1,
+        1,
+        2.2
+      ],
+      "grid_density": 32
+    },
+    "viewer_options": {
+      "camera_pos": [
+        2.5,
+        2.5,
+        1.5
+      ],
+      "camera_lookat": [
+        0,
+        0,
+        0.5
+      ],
+      "camera_fov": 40,
+      "res": [
+        480,
+        360
+      ]
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "default",
+        "params": {
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "plate",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            0,
+            0,
+            0.4
+          ],
+          "size": [
+            0.6,
+            0.6,
+            0.02
+          ],
+          "fixed": true
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "iron",
+        "params": {
+          "vis_mode": "visual",
+          "color": [
+            0.6,
+            0.6,
+            0.6,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "emitters": [
+    {
+      "name": "water_emitter",
+      "material": {
+        "type": "mpm.liquid",
+        "params": {
+          "E": 50000,
+          "nu": 0.3,
+          "rho": 1000,
+          "viscous": true
+        }
+      },
+      "max_particles": 30000,
+      "surface": {
+        "type": "smooth",
+        "params": {
+          "vis_mode": "particle",
+          "color": [
+            0.2,
+            0.4,
+            0.9,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [],
+  "run": {
+    "horizon": 700,
+    "actions": [
+      {
+        "type": "emit",
+        "emitter": "water_emitter",
+        "params": {
+          "droplet_shape": "circle",
+          "droplet_size": 0.05,
+          "pos": [
+            0,
+            0,
+            1.5
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "speed": 1.2,
+          "p_size": 0.005
+        },
+        "start": 0,
+        "stop": 300,
+        "every": 1
+      }
+    ],
+    "render_every": 10
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_long_smooth_f12/videos",
+    "name": "11_water_stream_plate",
+    "fps": 12,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true,
+    "render_every": 10
+  },
+  "lights": []
+}

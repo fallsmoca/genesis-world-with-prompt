@@ -1,0 +1,171 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 16,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -1,
+        -1,
+        0
+      ],
+      "upper_bound": [
+        1,
+        1,
+        2
+      ],
+      "grid_density": 64
+    },
+    "viewer_options": {
+      "camera_pos": [
+        3,
+        3,
+        2
+      ],
+      "camera_lookat": [
+        0,
+        0,
+        0.5
+      ],
+      "camera_fov": 40,
+      "res": [
+        480,
+        360
+      ]
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      }
+    },
+    {
+      "name": "box",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            0,
+            0,
+            0.1
+          ],
+          "size": [
+            0.4,
+            0.4,
+            0.12
+          ]
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.6,
+            0.6,
+            0.6,
+            1.0
+          ],
+          "vis_mode": "visual"
+        }
+      }
+    }
+  ],
+  "emitters": [
+    {
+      "name": "liquid_spout",
+      "material": {
+        "type": "mpm.liquid",
+        "params": {
+          "E": 50000,
+          "nu": 0.3,
+          "rho": 1000,
+          "viscous": true
+        }
+      },
+      "max_particles": 50000,
+      "surface": {
+        "type": "smooth",
+        "params": {
+          "color": [
+            0.2,
+            0.4,
+            1.0,
+            1.0
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [],
+  "run": {
+    "horizon": 180,
+    "actions": [
+      {
+        "type": "emit",
+        "emitter": "liquid_spout",
+        "params": {
+          "droplet_shape": "circle",
+          "droplet_size": 0.04,
+          "pos": [
+            0,
+            0,
+            1.8
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "speed": 1.0,
+          "theta": 0.02
+        },
+        "start": 0,
+        "every": 1,
+        "stop": 180
+      }
+    ],
+    "render_every": 18
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/videos",
+    "name": "04_water_pour_box",
+    "fps": 5,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true,
+    "render_every": 18
+  }
+}

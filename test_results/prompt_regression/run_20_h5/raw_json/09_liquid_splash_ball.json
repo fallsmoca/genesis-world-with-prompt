@@ -1,0 +1,173 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 16,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -1,
+        -1,
+        -0.2
+      ],
+      "upper_bound": [
+        1,
+        1,
+        2
+      ],
+      "grid_density": 64
+    },
+    "viewer_options": {
+      "camera_pos": [
+        2.5,
+        2.5,
+        1.5
+      ],
+      "camera_lookat": [
+        0,
+        0,
+        0.5
+      ],
+      "camera_fov": 40,
+      "res": [
+        960,
+        640
+      ]
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      }
+    },
+    {
+      "name": "obstacle",
+      "morph": {
+        "type": "box",
+        "params": {
+          "pos": [
+            0.3,
+            0,
+            0.15
+          ],
+          "size": [
+            0.2,
+            0.2,
+            0.3
+          ]
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "iron",
+        "params": {
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "liquid_sphere",
+      "morph": {
+        "type": "sphere",
+        "params": {
+          "pos": [
+            0,
+            0,
+            0.8
+          ],
+          "radius": 0.15
+        }
+      },
+      "material": {
+        "type": "mpm.liquid",
+        "params": {
+          "E": 50000,
+          "nu": 0.3,
+          "rho": 1000,
+          "viscous": true
+        }
+      },
+      "surface": {
+        "type": "smooth",
+        "params": {
+          "color": [
+            0.2,
+            0.4,
+            1,
+            1
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "emitters": [],
+  "cameras": [
+    {
+      "name": "main",
+      "type": "perspective",
+      "fov": 40,
+      "pos": [
+        2.5,
+        2.5,
+        1.5
+      ],
+      "lookat": [
+        0,
+        0,
+        0.5
+      ]
+    }
+  ],
+  "lights": [],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [],
+  "run": {
+    "horizon": 500,
+    "actions": [
+      {
+        "type": "render",
+        "cameras": [
+          "main"
+        ]
+      }
+    ]
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results",
+    "name": "liquid_splash_obstacle",
+    "fps": 60,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true
+  }
+}

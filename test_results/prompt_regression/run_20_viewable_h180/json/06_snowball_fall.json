@@ -1,0 +1,131 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 16,
+      "gravity": [
+        0,
+        0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -1,
+        -1,
+        0
+      ],
+      "upper_bound": [
+        1,
+        1,
+        2
+      ],
+      "grid_density": 64
+    },
+    "viewer_options": {
+      "camera_pos": [
+        3,
+        3,
+        2
+      ],
+      "camera_lookat": [
+        0,
+        0,
+        0.5
+      ],
+      "camera_fov": 40,
+      "res": [
+        480,
+        360
+      ]
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "default",
+        "params": {
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "snow_ball",
+      "morph": {
+        "type": "sphere",
+        "params": {
+          "pos": [
+            0,
+            0,
+            1.2
+          ],
+          "radius": 0.15
+        }
+      },
+      "material": {
+        "type": "mpm.snow",
+        "params": {
+          "E": 50000,
+          "nu": 0.2,
+          "rho": 400,
+          "yield_lower": 0.02,
+          "yield_higher": 0.05
+        }
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "emitters": [],
+  "cameras": [],
+  "lights": [],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [],
+  "run": {
+    "horizon": 180,
+    "actions": [],
+    "render_every": 18
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results/prompt_regression/run_20_viewable_h180/videos",
+    "name": "06_snowball_fall",
+    "fps": 5,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true,
+    "render_every": 18
+  }
+}

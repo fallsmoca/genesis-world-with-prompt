@@ -1,0 +1,123 @@
+按截图中的主题与难度排序；右侧“来源”为截图中给出的编号。重复截图重叠处已合并。
+
+刚体与一般力学
+
+  ------------------------------------------------------------------------------
+   难度  Exact prompt                                                      来源
+  ------ ---------------------------------------------------------------- ------
+    低   A stone rolls down a hill.                                         31
+
+    低   A rolling ball continues to travel in a straight line across a     32
+         grassy field.                                                    
+
+    低   A book slides off the edge of the table and falls to the ground.   31
+
+    中   A toy car sits still on a smooth, wooden floor. A hand gently      32
+         pushes it, and it rolls forward a short distance. The background 
+         is a brightly lit playroom.                                      
+
+    中   A small wooden block slides down a smooth, steep metal slide.      31
+
+    中   A skydiver steps out of an airplane, and falls downwards.          33
+
+    高   A child pours colorful beads from a plastic container into a       25
+         glass jar until they overflow, scattering on the floor.          
+
+    高   A person pushes a shopping cart; the cart begins to move down a    32
+         smooth aisle. The background shows a supermarket aisle.          
+  ------------------------------------------------------------------------------
+
+软体、弹性、形变
+
+  ------------------------------------------------------------------------------
+   难度  Exact prompt                                                      来源
+  ------ ---------------------------------------------------------------- ------
+    低   A child jumps on a trampoline, which depresses with each landing   31
+         and returns to shape as the child jumps up.                      
+
+    低   A vibrant, elastic tennis ball is thrown forcefully towards the    34
+         ground, capturing its dynamic interaction with the surface upon  
+         impact.                                                          
+
+    中   A timelapse of a water-filled sponge being forcefully squeezed     34
+         by hand, with the pressure intensifying rapidly over time.       
+
+    中   A timelapse of a water-filled soft towel being forcefully          34
+         squeezed by hand, with the pressure intensifying rapidly over    
+         time.                                                            
+
+    中   A timelapse of a balloon filled with air being pressed down by     34
+         hand, with the pressure intensifying rapidly over time.          
+
+    高   A hand slowly presses a needle into the surface of a fully         34
+         inflated balloon, with the tip gradually penetrating the outer   
+         layer.                                                           
+
+    高   A pin slowly presses into the surface of a water-filled balloon,   34
+         with the tip gradually penetrating the outer layer.              
+
+    高   A hand stretches a coiled spring attached to a wall. Once          32
+         released, the spring snaps back to its original shape. Arrows    
+         illustrate the tension and restoring force.                      
+  ------------------------------------------------------------------------------
+
+流体与材料流动
+
+  ------------------------------------------------------------------------------
+   难度  Exact prompt                                                      来源
+  ------ ---------------------------------------------------------------- ------
+    低   A teapot pours hot tea into a cup.                                 31
+
+    低   Milk is poured into coffee.                                        31
+
+    低   Raindrops fall into a pond.                                        31
+
+    中   A black balloon is attached to a fixed electric air pump hose on   35
+         a table with a plain wall in the background. Air is being pumped 
+         in the balloon.                                                  
+
+    中   A clear glass of vinegar is gently poured into a glass of water.   36
+
+    中   A clear glass of juice is gently poured into a glass of water.     36
+
+    高   A cup of water is slowly poured out in the space station,          34
+         releasing the liquid into the surrounding area.                  
+
+    高   A person vigorously twists a wet towel, water spraying outwards    25
+         in a visible arc.                                                
+
+    高   A leaf blower is pointed at a patch of leaves on a lawn; the       25
+         leaves are forcefully displaced in a specific direction.         
+  ------------------------------------------------------------------------------
+
+碰撞、接触与反弹
+
+  ------------------------------------------------------------------------------
+   难度  Exact prompt                                                      来源
+  ------ ---------------------------------------------------------------- ------
+    低   A tennis ball hits the ground and bounces back up.                 31
+
+    低   A basketball is thrown against a wall and bounces back.            31
+
+    低   Two billiard balls collide.                                        33
+
+    中   Two billiard balls collide on the table and separate.              31
+
+    中   A bowling ball rolls straight down the lane, hitting and           31
+         knocking down all the pins.                                      
+
+    中   A light-colored wooden tabletop with two pipes at the edges. A     35
+         blue and yellow tennis ball roll out of the pipes and towards    
+         each other.                                                      
+
+    高   A large rock rolls down a hill, hitting a small rock and causing   31
+         both to roll.                                                    
+
+    高   Two toy cars collide on a track, causing one to spin while the     33
+         other continues in a new direction                               
+
+    高   A row of colorful wooden blocks lined up on a wooden table with    35
+         a wooden stick attached to a black rotating platform. The        
+         platform rotates clockwise and the wooden stick hits the first   
+         block as it rotates.                                             
+  ------------------------------------------------------------------------------

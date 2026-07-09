@@ -1,0 +1,289 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 8,
+      "gravity": [
+        0.0,
+        0.0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -3.0,
+        -3.0,
+        -0.2
+      ],
+      "upper_bound": [
+        3.0,
+        3.0,
+        3.5
+      ],
+      "grid_density": 32
+    },
+    "viewer_options": {
+      "camera_pos": [
+        2.7,
+        2.7,
+        1.8
+      ],
+      "camera_lookat": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "camera_fov": 42
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      }
+    },
+    {
+      "name": "bowling_ball",
+      "morph": {
+        "type": "sphere",
+        "params": {
+          "pos": [
+            -0.75,
+            0,
+            0.18
+          ],
+          "radius": 0.16
+        }
+      },
+      "material": {
+        "type": "mpm.elastic",
+        "params": {
+          "E": 200000,
+          "nu": 0.3,
+          "rho": 1200
+        }
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.08,
+            0.08,
+            0.1,
+            1
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    },
+    {
+      "name": "pin_0",
+      "fixed": false,
+      "morph": {
+        "type": "cylinder",
+        "params": {
+          "pos": [
+            0.35,
+            -0.12,
+            0.22
+          ],
+          "radius": 0.035,
+          "height": 0.3,
+          "fixed": false
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "default",
+        "params": {
+          "color": [
+            0.95,
+            0.95,
+            0.9,
+            1
+          ],
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "pin_1",
+      "fixed": false,
+      "morph": {
+        "type": "cylinder",
+        "params": {
+          "pos": [
+            0.42,
+            -0.039999999999999994,
+            0.22
+          ],
+          "radius": 0.035,
+          "height": 0.3,
+          "fixed": false
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "default",
+        "params": {
+          "color": [
+            0.95,
+            0.95,
+            0.9,
+            1
+          ],
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "pin_2",
+      "fixed": false,
+      "morph": {
+        "type": "cylinder",
+        "params": {
+          "pos": [
+            0.35,
+            0.04000000000000001,
+            0.22
+          ],
+          "radius": 0.035,
+          "height": 0.3,
+          "fixed": false
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "default",
+        "params": {
+          "color": [
+            0.95,
+            0.95,
+            0.9,
+            1
+          ],
+          "vis_mode": "visual"
+        }
+      }
+    },
+    {
+      "name": "pin_3",
+      "fixed": false,
+      "morph": {
+        "type": "cylinder",
+        "params": {
+          "pos": [
+            0.42,
+            0.12,
+            0.22
+          ],
+          "radius": 0.035,
+          "height": 0.3,
+          "fixed": false
+        }
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      },
+      "surface": {
+        "type": "default",
+        "params": {
+          "color": [
+            0.95,
+            0.95,
+            0.9,
+            1
+          ],
+          "vis_mode": "visual"
+        }
+      }
+    }
+  ],
+  "emitters": [],
+  "cameras": [
+    {
+      "name": "output_cam",
+      "params": {
+        "pos": [
+          2.7,
+          2.7,
+          1.8
+        ],
+        "lookat": [
+          0.0,
+          0.0,
+          0.75
+        ],
+        "fov": 42,
+        "res": [
+          640,
+          480
+        ],
+        "model": "pinhole"
+      }
+    }
+  ],
+  "lights": [],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [
+    {
+      "type": "set_velocity",
+      "entity": "bowling_ball",
+      "value": [
+        1.4,
+        0,
+        0
+      ]
+    }
+  ],
+  "run": {
+    "horizon": 300,
+    "render_every": 3,
+    "actions": []
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos",
+    "name": "30_a_bowling_ball_rolls_down_a_lane_and_hits_",
+    "fps": 24,
+    "render_every": 3,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true
+  },
+  "metadata": {
+    "original_prompt": "A bowling ball rolls straight down the lane, hitting and knocking down all the pins.",
+    "normalized_prompt": "A bowling ball rolls down a lane and hits a row of upright cylinders.",
+    "difficulty": "中",
+    "source": "31"
+  }
+}

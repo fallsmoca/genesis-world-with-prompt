@@ -1,0 +1,200 @@
+{
+  "init": {
+    "backend": "gpu",
+    "precision": "32",
+    "logging_level": "info"
+  },
+  "scene": {
+    "show_viewer": false,
+    "sim_options": {
+      "dt": 0.004,
+      "substeps": 8,
+      "gravity": [
+        0.0,
+        0.0,
+        -9.81
+      ]
+    },
+    "mpm_options": {
+      "lower_bound": [
+        -3.0,
+        -3.0,
+        -0.2
+      ],
+      "upper_bound": [
+        3.0,
+        3.0,
+        3.5
+      ],
+      "grid_density": 32
+    },
+    "viewer_options": {
+      "camera_pos": [
+        2.7,
+        2.7,
+        1.8
+      ],
+      "camera_lookat": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "camera_fov": 42
+    },
+    "vis_options": {
+      "visualize_mpm_boundary": false,
+      "rendered_envs_idx": [
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "name": "ground",
+      "morph": {
+        "type": "plane",
+        "params": {}
+      },
+      "material": {
+        "type": "rigid",
+        "params": {}
+      }
+    },
+    {
+      "name": "ball_a",
+      "morph": {
+        "type": "sphere",
+        "params": {
+          "pos": [
+            -0.45,
+            0,
+            0.18
+          ],
+          "radius": 0.12
+        }
+      },
+      "material": {
+        "type": "mpm.elastic",
+        "params": {
+          "E": 80000,
+          "nu": 0.3,
+          "rho": 600
+        }
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.1,
+            0.4,
+            0.9,
+            1
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    },
+    {
+      "name": "ball_b",
+      "morph": {
+        "type": "sphere",
+        "params": {
+          "pos": [
+            0.45,
+            0,
+            0.18
+          ],
+          "radius": 0.12
+        }
+      },
+      "material": {
+        "type": "mpm.elastic",
+        "params": {
+          "E": 80000,
+          "nu": 0.3,
+          "rho": 600
+        }
+      },
+      "surface": {
+        "type": "rough",
+        "params": {
+          "color": [
+            0.95,
+            0.8,
+            0.1,
+            1
+          ],
+          "vis_mode": "particle"
+        }
+      }
+    }
+  ],
+  "emitters": [],
+  "cameras": [
+    {
+      "name": "output_cam",
+      "params": {
+        "pos": [
+          2.7,
+          2.7,
+          1.8
+        ],
+        "lookat": [
+          0.0,
+          0.0,
+          0.75
+        ],
+        "fov": 42,
+        "res": [
+          640,
+          480
+        ],
+        "model": "pinhole"
+      }
+    }
+  ],
+  "lights": [],
+  "build": {
+    "n_envs": 0
+  },
+  "post_build": [
+    {
+      "type": "set_velocity",
+      "entity": "ball_a",
+      "value": [
+        1.1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "set_velocity",
+      "entity": "ball_b",
+      "value": [
+        -1.1,
+        0,
+        0
+      ]
+    }
+  ],
+  "run": {
+    "horizon": 300,
+    "render_every": 3,
+    "actions": []
+  },
+  "output": {
+    "dir": "/mnt/hdd/gs_dev/genesis-world/test_results/docx_prompt_validation/mpm_videos",
+    "name": "28_two_billiard_like_soft_balls_collide",
+    "fps": 24,
+    "render_every": 3,
+    "record_video": true,
+    "save_final_rgb": true,
+    "save_config": true
+  },
+  "metadata": {
+    "original_prompt": "Two billiard balls collide.",
+    "normalized_prompt": "Two billiard-like soft balls collide.",
+    "difficulty": "低",
+    "source": "33"
+  }
+}
